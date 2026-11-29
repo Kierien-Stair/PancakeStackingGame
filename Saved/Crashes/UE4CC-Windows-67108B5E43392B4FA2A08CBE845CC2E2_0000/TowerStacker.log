@@ -1,0 +1,1409 @@
+﻿Log file open, 11/26/26 11:23:29
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: TowerStacker
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 14 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 1.116942
+LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -5:00, Platform Override: ''
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin CLionSourceCodeAccess
+LogPluginManager: Mounting plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting plugin GitSourceControl
+LogPluginManager: Mounting plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting plugin NullSourceCodeAccess
+LogPluginManager: Mounting plugin PerforceSourceControl
+LogPluginManager: Mounting plugin PlasticSourceControl
+LogPluginManager: Mounting plugin SubversionSourceControl
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin CryptoKeys
+LogPluginManager: Mounting plugin CurveEditorTools
+LogPluginManager: Mounting plugin DataValidation
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GameplayTagsEditor
+LogPluginManager: Mounting plugin MacGraphicsSwitching
+LogPluginManager: Mounting plugin MaterialAnalyzer
+LogPluginManager: Mounting plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting plugin PluginBrowser
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin ProxyLODPlugin
+LogPluginManager: Mounting plugin SkeletalReduction
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MagicLeapMedia
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin AndroidMedia
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin MediaPlayerEditor
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin NetcodeUnitTest
+LogPluginManager: Mounting plugin NUTUnrealEngine4
+LogPluginManager: Mounting plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting plugin OnlineSubsystemIOS
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting plugin AndroidMoviePlayer
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin AppleMoviePlayer
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GoogleCloudMessaging
+LogPluginManager: Mounting plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin PostSplashScreen
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin SteamVR
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogPluginManager: Mounting plugin ScreenshotTools
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogInit: Build: ++UE4+Release-4.24-CL-11590370
+LogInit: Engine Version: 4.24.3-11590370+++UE4+Release-4.24
+LogInit: Compatible Engine Version: 4.24.0-10570792+++UE4+Release-4.24
+LogInit: Net CL: 10570792
+LogInit: OS: Windows 10 (Release 2009) (), CPU: Intel(R) Core(TM) i5-4570 CPU @ 3.20GHz, GPU: NVIDIA GeForce GT 1030
+LogInit: Compiled (64-bit): Feb 24 2020 15:39:18
+LogInit: Compiled with Visual C++: 19.16.27032.01
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.24
+LogInit: Command Line: 
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_4.24/Engine/Binaries/Win64/
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 25
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 3
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 37
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 36
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 2
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 2
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 36
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 11
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 2
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 2
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 31
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 8
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 9
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 8
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[r.VSync:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.26-16.23.29:524][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2026.11.26-16.23.29:524][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.26-16.23.29:524][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.26-16.23.29:530][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.11.26-16.23.29:530][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:1]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountPerSlice:1]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:32.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:32.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.SampleCount:16]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.JitterIntegration:0]]
+[2026.11.26-16.23.29:531][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:16]]
+[2026.11.26-16.23.29:531][  0]LogInit: Selected Device Profile: [Windows]
+[2026.11.26-16.23.29:531][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2026.11.26-16.23.29:536][  0]LogHAL: Display: Platform has ~ 16 GB [17130061824 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.11.26-16.23.29:536][  0]LogInit: Going up to parent DeviceProfile []
+[2026.11.26-16.23.29:536][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.11.26-16.23.29:536][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:536][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:1]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountPerSlice:1]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:32.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:32.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.SampleCount:16]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.JitterIntegration:0]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:16]]
+[2026.11.26-16.23.29:537][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.11.26-16.23.29:537][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2026.11.26-16.23.29:538][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2026.11.26-16.23.29:538][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.26-16.23.29:538][  0]LogInit: Computer: DESKTOP-U20G1KO
+[2026.11.26-16.23.29:538][  0]LogInit: User: Tammy
+[2026.11.26-16.23.29:538][  0]LogInit: CPU Page size=4096, Cores=4
+[2026.11.26-16.23.29:538][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.11.26-16.23.29:538][  0]LogMemory: Memory total: Physical=16.0GB (16GB approx)
+[2026.11.26-16.23.29:538][  0]LogMemory: Platform Memory Stats for Windows
+[2026.11.26-16.23.29:538][  0]LogMemory: Process Physical Memory: 106.29 MB used, 106.29 MB peak
+[2026.11.26-16.23.29:538][  0]LogMemory: Process Virtual Memory: 99.86 MB used, 99.86 MB peak
+[2026.11.26-16.23.29:538][  0]LogMemory: Physical Memory: 9650.98 MB used,  6685.52 MB free, 16336.50 MB total
+[2026.11.26-16.23.29:538][  0]LogMemory: Virtual Memory: 5123.84 MB used,  134212608.00 MB free, 134217728.00 MB total
+[2026.11.26-16.23.29:541][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.11.26-16.23.29:591][  0]LogInit: Using OS detected language (en-US).
+[2026.11.26-16.23.29:591][  0]LogInit: Using OS detected locale (en-US).
+[2026.11.26-16.23.29:592][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so the 'en' localization will be used.
+[2026.11.26-16.23.29:870][  0]LogInit: Setting process to per monitor DPI aware
+[2026.11.26-16.23.29:903][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2026.11.26-16.23.29:903][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.11.26-16.23.30:124][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2026.11.26-16.23.30:125][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2026.11.26-16.23.30:125][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2026.11.26-16.23.30:125][  0]LogD3D11RHI: D3D11 adapters:
+[2026.11.26-16.23.30:348][  0]LogD3D11RHI:    0. 'NVIDIA GeForce GT 1030' (Feature Level 11_0)
+[2026.11.26-16.23.30:348][  0]LogD3D11RHI:       1967/0/8168 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:2, VendorId:0x10de
+[2026.11.26-16.23.30:351][  0]LogD3D11RHI:    1. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2026.11.26-16.23.30:351][  0]LogD3D11RHI:       0/0/8168 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2026.11.26-16.23.30:351][  0]LogD3D11RHI: Chosen D3D11 Adapter: 0
+[2026.11.26-16.23.30:360][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2026.11.26-16.23.30:360][  0]LogD3D11RHI:     GPU DeviceId: 0x1d01 (for the marketing name, search the web for "GPU Device Id")
+[2026.11.26-16.23.30:360][  0]LogWindows: EnumDisplayDevices:
+[2026.11.26-16.23.30:361][  0]LogWindows:    0. 'NVIDIA GeForce GT 1030' (P:0 D:1)
+[2026.11.26-16.23.30:361][  0]LogWindows:    1. 'NVIDIA GeForce GT 1030' (P:1 D:1)
+[2026.11.26-16.23.30:361][  0]LogWindows: DebugString: FoundDriverCount:2 
+[2026.11.26-16.23.30:361][  0]LogD3D11RHI:     Adapter Name: NVIDIA GeForce GT 1030
+[2026.11.26-16.23.30:361][  0]LogD3D11RHI:   Driver Version: 560.94 (internal:32.0.15.6094, unified:560.94)
+[2026.11.26-16.23.30:361][  0]LogD3D11RHI:      Driver Date: 8-14-2024
+[2026.11.26-16.23.30:361][  0]LogRHI: Texture pool is 1377 MB (70% of 1967 MB)
+[2026.11.26-16.23.30:496][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2026.11.26-16.23.30:496][  0]LogD3D11RHI: Async texture creation enabled
+[2026.11.26-16.23.30:524][  0]LogD3D11RHI: GPU Timing Frequency: 1000.000000 (Debug: 2 2)
+[2026.11.26-16.23.31:144][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AllDesktop'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ATC'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC1'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC1a'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_PVRTC'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ATCClient'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC1Client'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC1aClient'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_PVRTCClient'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2026.11.26-16.23.31:183][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2026.11.26-16.23.31:207][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2026.11.26-16.23.31:207][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2026.11.26-16.23.31:217][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxNoEditor'
+[2026.11.26-16.23.31:227][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2026.11.26-16.23.31:236][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2026.11.26-16.23.31:246][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64NoEditor'
+[2026.11.26-16.23.31:256][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Client'
+[2026.11.26-16.23.31:266][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Server'
+[2026.11.26-16.23.31:303][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Lumin'
+[2026.11.26-16.23.31:303][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LuminClient'
+[2026.11.26-16.23.31:324][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2026.11.26-16.23.31:324][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2026.11.26-16.23.31:334][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsNoEditor'
+[2026.11.26-16.23.31:345][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.11.26-16.23.31:354][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.11.26-16.23.31:364][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.11.26-16.23.31:364][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2026.11.26-16.23.31:368][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.11.26-16.23.31:409][  0]LogShaderCompilers: Guid format shader working directory is -31 characters bigger than the processId version (../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Intermediate/Shaders/WorkingDirectory/1908/).
+[2026.11.26-16.23.31:409][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/Tammy/AppData/Local/Temp/UnrealShaderWorkingDir/85EBA29C452DC756B4999F822CAD74FF/'.
+[2026.11.26-16.23.31:410][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2026.11.26-16.23.31:410][  0]LogShaderCompilers: Cannot use XGE Shader Compiler as Incredibuild is not installed on this machine.
+[2026.11.26-16.23.31:410][  0]LogShaderCompilers: Display: Using Local Shader Compiler.
+[2026.11.26-16.23.32:275][  0]LogDerivedDataCache: Display: Max Cache Size: 512 MB
+[2026.11.26-16.23.32:355][  0]LogDerivedDataCache: Loaded boot cache 0.08s 78MB C:/Users/Tammy/AppData/Local/UnrealEngine/4.24/DerivedDataCache/Boot.ddc.
+[2026.11.26-16.23.32:356][  0]LogDerivedDataCache: Display: Loaded Boot cache: C:/Users/Tammy/AppData/Local/UnrealEngine/4.24/DerivedDataCache/Boot.ddc
+[2026.11.26-16.23.32:356][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.11.26-16.23.32:356][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2026.11.26-16.23.32:356][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.11.26-16.23.32:356][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2026.11.26-16.23.32:368][  0]LogDerivedDataCache: Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2026.11.26-16.23.32:368][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.11.26-16.23.32:368][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchical cache Hierarchy.
+[2026.11.26-16.23.32:370][  0]LogDerivedDataCache: Using Local data cache path C:/Users/Tammy/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2026.11.26-16.23.32:370][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2026.11.26-16.23.32:370][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchical cache Hierarchy.
+[2026.11.26-16.23.32:399][  0]LogMaterial: Verifying Global Shaders for PCD3D_SM5
+[2026.11.26-16.23.32:402][  0]LogSlate: Using FreeType 2.10.0
+[2026.11.26-16.23.32:402][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.11.26-16.23.32:476][  0]LogAssetRegistry: FAssetRegistry took 0.0038 seconds to start up
+[2026.11.26-16.23.32:827][  0]LogInit: Selected Device Profile: [Windows]
+[2026.11.26-16.23.33:011][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.11.26-16.23.33:011][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2026.11.26-16.23.33:011][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.11.26-16.23.33:011][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2026.11.26-16.23.33:011][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.11.26-16.23.33:027][  0]LogNetVersion: TowerStacker 1.0.0, NetCL: 10570792, EngineNetVer: 13, GameNetVer: 0 (Checksum: 4081141083)
+[2026.11.26-16.23.34:344][  0]LogPackageLocalizationCache: Processed 10 localized package path(s) for 1 prioritized culture(s) in 0.052331 seconds
+[2026.11.26-16.23.34:352][  0]LogUObjectArray: 46750 objects as part of root set at end of initial load.
+[2026.11.26-16.23.34:352][  0]LogUObjectAllocator: 8137160 out of 0 bytes used by permanent object pool.
+[2026.11.26-16.23.34:352][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.11.26-16.23.34:890][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2026.11.26-16.23.34:894][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.11.26-16.23.34:958][  0]SourceControl: Source control is disabled
+[2026.11.26-16.23.34:958][  0]SourceControl: Source control is disabled
+[2026.11.26-16.23.34:960][  0]SourceControl: Source control is disabled
+[2026.11.26-16.23.34:961][  0]SourceControl: Source control is disabled
+[2026.11.26-16.23.34:962][  0]SourceControl: Source control is disabled
+[2026.11.26-16.23.34:968][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.11.26-16.23.34:969][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.11.26-16.23.35:083][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.11.26-16.23.35:097][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.26-16.23.35:097][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.26-16.23.35:197][  0]LogOcInput: OculusInput pre-init called
+[2026.11.26-16.23.35:209][  0]LogWindows: Failed to load 'OVRPlugin.dll' (GetLastError=126)
+[2026.11.26-16.23.35:210][  0]LogWindows: File 'OVRPlugin.dll' does not exist
+[2026.11.26-16.23.35:289][  0]LogEngine: Initializing Engine...
+[2026.11.26-16.23.35:290][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2026.11.26-16.23.35:292][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.11.26-16.23.35:673][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.11.26-16.23.35:680][  0]LogAIModule: Creating AISystem for world Untitled
+[2026.11.26-16.23.35:697][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.23.35:697][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.23.35:697][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.23.35:697][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.23.35:697][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.26-16.23.35:697][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.23.35:697][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.26-16.23.35:697][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.23.35:698][  0]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.26-16.23.35:698][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.26-16.23.35:728][  0]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.26-16.23.35:728][  0]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.23.35:728][  0]LogAudioMixer: Display: Is Default: Yes
+[2026.11.26-16.23.35:728][  0]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.26-16.23.35:728][  0]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.26-16.23.35:728][  0]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.26-16.23.35:728][  0]LogAudioMixer: Display: Channel Order:
+[2026.11.26-16.23.35:729][  0]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.26-16.23.35:729][  0]LogAudioMixer: Display: 1: FrontRight
+[2026.11.26-16.23.35:762][  0]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.23.35:768][  0]LogInit: FAudioDevice initialized.
+[2026.11.26-16.23.35:768][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.11.26-16.23.36:070][  0]LogDerivedDataCache: Saved boot cache 0.30s 78MB C:/Users/Tammy/AppData/Local/UnrealEngine/4.24/DerivedDataCache/Boot.ddc.
+[2026.11.26-16.23.36:071][  0]LogInit: Texture streaming: Enabled
+[2026.11.26-16.23.36:082][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2026.11.26-16.23.36:082][  0]LogEditorSessionSummary: Verbose: Initializing EditorSessionSummaryWriter for editor session tracking
+[2026.11.26-16.23.36:085][  0]LogEditorSessionSummary: EditorSessionSummaryWriter initialized
+[2026.11.26-16.23.36:131][  0]LogInit: Transaction tracking system initialized
+[2026.11.26-16.23.36:143][  0]BlueprintLog: New page: Editor Load
+[2026.11.26-16.23.36:182][  0]LocalizationService: Localization service is disabled
+[2026.11.26-16.23.36:243][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.11.26-16.23.36:244][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.11.26-16.23.36:511][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/' took 0.01s
+[2026.11.26-16.23.36:511][  0]LogCook: Display: Max memory allowance for cook 16384mb min free memory 0mb
+[2026.11.26-16.23.36:511][  0]LogCook: Display: Mobile HDR setting 1
+[2026.11.26-16.23.37:315][  0]SourceControl: Source control is disabled
+[2026.11.26-16.23.37:315][  0]Cmd: MAP LOAD FILE="../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/StarterContent/Maps/Minimal_Default.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.11.26-16.23.37:336][  0]LightingResults: New page: Lighting Build
+[2026.11.26-16.23.37:337][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.23.37:337][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.23.37:337][  0]MapCheck: New page: Map Check
+[2026.11.26-16.23.37:337][  0]LightingResults: New page: Lighting Build
+[2026.11.26-16.23.37:362][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.98ms
+[2026.11.26-16.23.38:019][  0]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.26-16.23.38:086][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.11.26-16.23.38:115][  0]LogUObjectHash: Compacting FUObjectHashTables data took   2.90ms
+[2026.11.26-16.23.38:116][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.11.26-16.23.38:116][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.318ms to complete.
+[2026.11.26-16.23.38:116][  0]LogFileHelpers: Loading map 'Minimal_Default' took 0.802
+[2026.11.26-16.23.38:518][  0]LogSlate: Took 0.000212 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.11.26-16.23.39:214][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.23.39:222][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.23.39:230][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.23.39:237][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.23.39:249][  0]LogCollectionManager: Loaded 0 collections in 0.002227 seconds
+[2026.11.26-16.23.39:279][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Collections/' took 0.00s
+[2026.11.26-16.23.39:279][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/Developers/Tammy/Collections/' took 0.00s
+[2026.11.26-16.23.39:279][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/Collections/' took 0.00s
+[2026.11.26-16.23.39:279][  0]LogContentBrowser: Native class hierarchy populated in 0.0093 seconds. Added 3015 classes and 717 folders.
+[2026.11.26-16.23.39:351][  0]LogContentBrowser: Native class hierarchy updated for 'WidgetCarousel' in 0.0003 seconds. Added 0 classes and 0 folders.
+[2026.11.26-16.23.39:710][  0]LogContentBrowser: Native class hierarchy updated for 'AddContentDialog' in 0.0003 seconds. Added 0 classes and 0 folders.
+[2026.11.26-16.23.39:788][  0]LogContentBrowser: Native class hierarchy updated for 'SceneOutliner' in 0.0004 seconds. Added 2 classes and 3 folders.
+[2026.11.26-16.23.41:668][  0]LogSlate: Took 0.000227 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.11.26-16.23.41:678][  0]LogSlate: Took 0.001519 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.11.26-16.23.41:854][  0]LogRenderer: Reallocating scene render targets to support 660x348 Format 10 NumSamples 1 (Frame:1).
+[2026.11.26-16.23.42:369][  0]LogContentBrowser: Native class hierarchy updated for 'HierarchicalLODOutliner' in 0.0004 seconds. Added 0 classes and 0 folders.
+[2026.11.26-16.23.42:369][  0]LogLoad: (Engine Initialization) Total time: 16.30 seconds
+[2026.11.26-16.23.42:369][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2026.11.26-16.23.43:135][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.11.26-16.23.43:192][  0]LogSlate: Took 0.001296 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.11.26-16.23.43:338][  2]LogAssetRegistry: Asset discovery search completed in 10.8626 seconds
+[2026.11.26-16.23.43:343][  2]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000017 seconds (updated 0 objects)
+[2026.11.26-16.23.57:888][638]LogEditorViewport: Clicking on Actor (LMB): BP_BlockSpawner_C (BlockSpawner)
+[2026.11.26-16.24.00:334][890]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.26-16.24.00:345][890]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.24.00:348][890]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.26-16.24.00:355][890]PIE: New page: PIE session: Minimal_Default (Nov 26, 2026, 6:24:00 AM)
+[2026.11.26-16.24.00:357][890]LogOnline: OSS: Creating online subsystem instance for: NULL
+[2026.11.26-16.24.00:359][890]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+[2026.11.26-16.24.00:360][890]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.24.00:367][890]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006402s)
+[2026.11.26-16.24.00:369][890]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.26-16.24.00:369][890]LogPlayLevel: PIE: World Init took: (0.002200s)
+[2026.11.26-16.24.00:370][890]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.009288s)
+[2026.11.26-16.24.00:394][890]LogUObjectHash: Compacting FUObjectHashTables data took   1.69ms
+[2026.11.26-16.24.00:397][890]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.24.00:397][890]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.24.00:397][890]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.24.00:397][890]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.24.00:397][890]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.26-16.24.00:397][890]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.24.00:397][890]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.26-16.24.00:397][890]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.24.00:398][890]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.26-16.24.00:398][890]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: Is Default: Yes
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: Channel Order:
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.26-16.24.00:421][890]LogAudioMixer: Display: 1: FrontRight
+[2026.11.26-16.24.00:435][890]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.24.00:437][890]LogInit: FAudioDevice initialized.
+[2026.11.26-16.24.00:464][890]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.26-16.24.00:475][890]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.26-11.24.00
+[2026.11.26-16.24.00:478][890]LogWorld: Bringing up level for play took: 0.004633
+[2026.11.26-16.24.00:478][890]LogOnline: OSS: Creating online subsystem instance for: :Context_3
+[2026.11.26-16.24.00:499][890]LogContentBrowser: Native class hierarchy updated for 'MovieSceneCapture' in 0.0005 seconds. Added 20 classes and 0 folders.
+[2026.11.26-16.24.00:503][890]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default 0.335
+[2026.11.26-16.24.00:503][890]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.24.00:959][934]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.00:959][934]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.02:035][ 61]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.02:035][ 61]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.04:411][346]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.04:411][346]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.05:097][428]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.05:097][428]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.05:380][462]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.05:380][462]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.05:775][509]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.05:775][509]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.10:968][131]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.10:968][131]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.11:542][200]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.11:542][200]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.12:209][280]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.12:209][280]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.12:768][347]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.24.12:773][347]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.26-16.24.12:793][347]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.26-16.24.12:793][347]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.24.12:797][347]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.24.12:797][347]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.24.12:797][347]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.24.12:798][347]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.24.12:799][347]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.24.12:808][347]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.24.12:809][347]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.24.12:812][347]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.24.12:836][347]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.24.12:839][347]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.24.12:844][347]LogUObjectHash: Compacting FUObjectHashTables data took   2.23ms
+[2026.11.26-16.24.12:895][349]LogPlayLevel: Display: Destroying online subsystem :Context_3
+[2026.11.26-16.24.31:087][309]LogSlate: Took 0.000259 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.11.26-16.24.31:110][309]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/BluePrints/BP_Block.BP_Block
+[2026.11.26-16.24.31:438][309]LogContentBrowser: Native class hierarchy updated for 'BlueprintGraph' in 0.0006 seconds. Added 121 classes and 0 folders.
+[2026.11.26-16.24.33:106][309]LogSlate: Took 0.000244 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.11.26-16.24.35:815][590]LogSlate: Window 'BP_Block' being destroyed
+[2026.11.26-16.24.40:498][ 89]LogRenderer: Reallocating scene render targets to support 772x460 Format 10 NumSamples 1 (Frame:1).
+[2026.11.26-16.24.50:053][196]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BluePrints/BP_Block" FILE="../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/BP_Block.uasset" SILENT=true
+[2026.11.26-16.24.50:086][196]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/BP_Block2811959046A16CA38F3049BCE16CF441.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/BP_Block.uasset'
+[2026.11.26-16.24.50:108][196]AssetCheck: New page: Asset Save: BP_Block
+[2026.11.26-16.24.50:108][196]LogContentValidation: Display: Validating Blueprint /Game/BluePrints/BP_Block.BP_Block
+[2026.11.26-16.24.53:363][518]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.26-16.24.53:375][518]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.24.53:376][518]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.26-16.24.53:380][518]LogPlayLevel: [PlayLevel] Compiling BP_Block before play...
+[2026.11.26-16.24.53:652][518]LogUObjectHash: Compacting FUObjectHashTables data took   4.98ms
+[2026.11.26-16.24.53:653][518]LogPlayLevel: PlayLevel: Blueprint regeneration took 277 ms (1 blueprints)
+[2026.11.26-16.24.53:654][518]PIE: New page: PIE session: Minimal_Default (Nov 26, 2026, 6:24:53 AM)
+[2026.11.26-16.24.53:655][518]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.24.53:660][518]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004004s)
+[2026.11.26-16.24.53:661][518]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.26-16.24.53:661][518]LogPlayLevel: PIE: World Init took: (0.001370s)
+[2026.11.26-16.24.53:661][518]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.005809s)
+[2026.11.26-16.24.53:691][518]LogUObjectHash: Compacting FUObjectHashTables data took   2.74ms
+[2026.11.26-16.24.53:691][518]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.24.53:691][518]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.24.53:691][518]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.24.53:691][518]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.24.53:691][518]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.26-16.24.53:691][518]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.24.53:691][518]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.26-16.24.53:691][518]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.24.53:692][518]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.26-16.24.53:692][518]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: Is Default: Yes
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: Channel Order:
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.26-16.24.53:717][518]LogAudioMixer: Display: 1: FrontRight
+[2026.11.26-16.24.53:731][518]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.24.53:734][518]LogInit: FAudioDevice initialized.
+[2026.11.26-16.24.53:748][518]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.26-16.24.53:750][518]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.26-11.24.53
+[2026.11.26-16.24.53:750][518]LogWorld: Bringing up level for play took: 0.001139
+[2026.11.26-16.24.53:750][518]LogOnline: OSS: Creating online subsystem instance for: :Context_6
+[2026.11.26-16.24.53:752][518]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default -0.416
+[2026.11.26-16.24.53:753][518]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.24.54:649][618]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.54:649][618]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.55:218][686]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.24.55:218][686]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.24.57:070][908]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.24.57:075][908]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.26-16.24.57:105][908]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.26-16.24.57:105][908]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.24.57:105][908]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.24.57:105][908]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.24.57:105][908]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.24.57:105][908]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.24.57:105][908]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.24.57:113][908]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.24.57:113][908]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.24.57:117][908]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.24.57:152][908]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.24.57:155][908]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.24.57:158][908]LogUObjectHash: Compacting FUObjectHashTables data took   2.65ms
+[2026.11.26-16.24.57:180][909]LogPlayLevel: Display: Destroying online subsystem :Context_6
+[2026.11.26-16.25.09:660][  5]LogEditorViewport: Clicking on Actor (LMB): BP_BlockSpawner_C (BlockSpawner)
+[2026.11.26-16.25.12:314][288]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.26-16.25.12:327][288]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.25.12:327][288]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.26-16.25.12:327][288]PIE: New page: PIE session: Minimal_Default (Nov 26, 2026, 6:25:12 AM)
+[2026.11.26-16.25.12:328][288]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.25.12:332][288]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004142s)
+[2026.11.26-16.25.12:333][288]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.26-16.25.12:334][288]LogPlayLevel: PIE: World Init took: (0.001787s)
+[2026.11.26-16.25.12:334][288]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.006091s)
+[2026.11.26-16.25.12:369][288]LogUObjectHash: Compacting FUObjectHashTables data took   2.77ms
+[2026.11.26-16.25.12:378][288]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.25.12:378][288]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.25.12:378][288]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.25.12:378][288]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.25.12:378][288]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.26-16.25.12:378][288]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.25.12:378][288]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.26-16.25.12:378][288]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.25.12:378][288]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.26-16.25.12:378][288]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: Is Default: Yes
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: Channel Order:
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.26-16.25.12:403][288]LogAudioMixer: Display: 1: FrontRight
+[2026.11.26-16.25.12:416][288]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.25.12:418][288]LogInit: FAudioDevice initialized.
+[2026.11.26-16.25.12:428][288]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.26-16.25.12:429][288]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.26-11.25.12
+[2026.11.26-16.25.12:429][288]LogWorld: Bringing up level for play took: 0.000995
+[2026.11.26-16.25.12:429][288]LogOnline: OSS: Creating online subsystem instance for: :Context_7
+[2026.11.26-16.25.12:431][288]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default 0.263
+[2026.11.26-16.25.12:432][288]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.25.13:261][377]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.13:261][377]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.13:886][452]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.13:886][452]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.14:286][500]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.14:287][500]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.14:904][574]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.25.14:916][574]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.26-16.25.14:936][574]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.26-16.25.14:936][574]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.25.14:936][574]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.25.14:936][574]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.25.14:936][574]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.25.14:936][574]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.25.14:937][574]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.25.14:946][574]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.25.14:947][574]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.25.14:951][574]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.25.14:984][574]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.25.14:987][574]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.25.14:991][574]LogUObjectHash: Compacting FUObjectHashTables data took   2.70ms
+[2026.11.26-16.25.15:012][575]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2026.11.26-16.25.22:746][ 17]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BluePrints/BP_Block" FILE="../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/BP_Block.uasset" SILENT=true
+[2026.11.26-16.25.22:762][ 17]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/BP_Block7648CBC04AC392F3C5E4F982EA6651B2.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/BP_Block.uasset'
+[2026.11.26-16.25.22:780][ 17]AssetCheck: New page: Asset Save: BP_Block
+[2026.11.26-16.25.22:780][ 17]LogContentValidation: Display: Validating Blueprint /Game/BluePrints/BP_Block.BP_Block
+[2026.11.26-16.25.25:192][263]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.26-16.25.25:204][263]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.25.25:204][263]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.26-16.25.25:207][263]LogPlayLevel: [PlayLevel] Compiling BP_Block before play...
+[2026.11.26-16.25.25:419][263]LogUObjectHash: Compacting FUObjectHashTables data took   3.66ms
+[2026.11.26-16.25.25:419][263]LogPlayLevel: PlayLevel: Blueprint regeneration took 214 ms (1 blueprints)
+[2026.11.26-16.25.25:419][263]PIE: New page: PIE session: Minimal_Default (Nov 26, 2026, 6:25:25 AM)
+[2026.11.26-16.25.25:420][263]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.25.25:424][263]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004109s)
+[2026.11.26-16.25.25:425][263]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.26-16.25.25:425][263]LogPlayLevel: PIE: World Init took: (0.001102s)
+[2026.11.26-16.25.25:425][263]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.005376s)
+[2026.11.26-16.25.25:460][263]LogUObjectHash: Compacting FUObjectHashTables data took   2.78ms
+[2026.11.26-16.25.25:461][263]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.25.25:461][263]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.25.25:461][263]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.25.25:461][263]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.25.25:461][263]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.26-16.25.25:461][263]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.25.25:461][263]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.26-16.25.25:461][263]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.25.25:461][263]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.26-16.25.25:461][263]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: Is Default: Yes
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: Channel Order:
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.26-16.25.25:485][263]LogAudioMixer: Display: 1: FrontRight
+[2026.11.26-16.25.25:500][263]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.25.25:502][263]LogInit: FAudioDevice initialized.
+[2026.11.26-16.25.25:508][263]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.26-16.25.25:510][263]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.26-11.25.25
+[2026.11.26-16.25.25:510][263]LogWorld: Bringing up level for play took: 0.001262
+[2026.11.26-16.25.25:510][263]LogOnline: OSS: Creating online subsystem instance for: :Context_8
+[2026.11.26-16.25.25:512][263]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default -0.657
+[2026.11.26-16.25.25:512][263]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.25.25:817][294]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.25:817][294]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.26:611][387]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.26:611][387]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.27:531][497]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.27:531][497]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.28:123][568]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.28:123][568]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.28:699][637]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.28:699][637]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.29:274][706]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.29:274][706]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.29:691][756]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.29:691][756]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.31:213][938]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.31:213][938]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.31:772][  5]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.31:772][  5]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.32:247][ 62]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.32:247][ 62]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.32:682][114]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.32:682][114]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.33:211][177]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.25.33:211][177]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.25.33:578][221]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.25.33:587][221]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.26-16.25.33:607][221]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.26-16.25.33:607][221]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.25.33:607][221]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.25.33:607][221]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.25.33:607][221]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.25.33:607][221]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.25.33:607][221]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.25.33:616][221]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.25.33:617][221]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.25.33:621][221]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.25.33:654][221]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.25.33:657][221]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.25.33:661][221]LogUObjectHash: Compacting FUObjectHashTables data took   2.64ms
+[2026.11.26-16.25.33:681][222]LogPlayLevel: Display: Destroying online subsystem :Context_8
+[2026.11.26-16.25.38:259][712]LogSlate: Took 0.010489 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.11.26-16.25.48:295][829]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Table)
+[2026.11.26-16.25.49:892][ 12]Cmd: DELETE
+[2026.11.26-16.25.49:892][ 12]Cmd: ACTOR DELETE
+[2026.11.26-16.25.49:909][ 12]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.11.26-16.25.49:946][ 12]LogUObjectHash: Compacting FUObjectHashTables data took   2.54ms
+[2026.11.26-16.25.49:947][ 12]LogEditorActor: Deleted 1 Actors (0.047 secs)
+[2026.11.26-16.25.50:362][ 60]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Chair)
+[2026.11.26-16.25.50:685][ 91]Cmd: DELETE
+[2026.11.26-16.25.50:685][ 91]Cmd: ACTOR DELETE
+[2026.11.26-16.25.50:686][ 91]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.11.26-16.25.50:720][ 91]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2026.11.26-16.25.50:721][ 91]LogEditorActor: Deleted 1 Actors (0.036 secs)
+[2026.11.26-16.25.51:156][142]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Chair)
+[2026.11.26-16.25.51:355][160]Cmd: DELETE
+[2026.11.26-16.25.51:355][160]Cmd: ACTOR DELETE
+[2026.11.26-16.25.51:357][160]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.11.26-16.25.51:390][160]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.11.26-16.25.51:391][160]LogEditorActor: Deleted 1 Actors (0.036 secs)
+[2026.11.26-16.25.52:276][265]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Floor)
+[2026.11.26-16.25.56:318][731]Cmd: TRANSACTION UNDO
+[2026.11.26-16.25.56:318][731]LogEditorTransaction: Undo Move Actors
+[2026.11.26-16.25.56:840][746]Cmd: TRANSACTION UNDO
+[2026.11.26-16.25.56:840][746]LogEditorTransaction: Undo Move Actors
+[2026.11.26-16.25.58:396][926]LogEditorViewport: Clicking on Actor (LMB): StackingPlayer_C (StackingPlayer)
+[2026.11.26-16.26.02:966][252]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/BluePrints/Player/StackingPlayer.StackingPlayer
+[2026.11.26-16.26.14:948][567]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/StackingPlayer87CA2E87483010B5B6A8BAA970056E01.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/Player/StackingPlayer.uasset'
+[2026.11.26-16.26.14:968][567]AssetCheck: New page: Asset Save: StackingPlayer
+[2026.11.26-16.26.14:968][567]LogContentValidation: Display: Validating Blueprint /Game/BluePrints/Player/StackingPlayer.StackingPlayer
+[2026.11.26-16.26.18:035][834]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.26-16.26.18:047][834]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.26.18:047][834]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.26-16.26.18:048][834]LogPlayLevel: [PlayLevel] Compiling StackingPlayer before play...
+[2026.11.26-16.26.18:363][834]LogUObjectHash: Compacting FUObjectHashTables data took   6.03ms
+[2026.11.26-16.26.18:364][834]LogPlayLevel: PlayLevel: Blueprint regeneration took 316 ms (1 blueprints)
+[2026.11.26-16.26.18:364][834]PIE: New page: PIE session: Minimal_Default (Nov 26, 2026, 6:26:18 AM)
+[2026.11.26-16.26.18:365][834]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.26.18:372][834]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006615s)
+[2026.11.26-16.26.18:373][834]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.26-16.26.18:373][834]LogPlayLevel: PIE: World Init took: (0.001189s)
+[2026.11.26-16.26.18:373][834]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.007974s)
+[2026.11.26-16.26.18:410][834]LogUObjectHash: Compacting FUObjectHashTables data took   2.73ms
+[2026.11.26-16.26.18:412][834]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.26.18:412][834]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.26.18:412][834]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.26.18:412][834]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.26.18:412][834]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.26-16.26.18:412][834]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.26.18:412][834]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.26-16.26.18:412][834]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.26.18:413][834]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.26-16.26.18:413][834]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: Is Default: Yes
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: Channel Order:
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.26-16.26.18:437][834]LogAudioMixer: Display: 1: FrontRight
+[2026.11.26-16.26.18:451][834]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.26-16.26.18:453][834]LogInit: FAudioDevice initialized.
+[2026.11.26-16.26.18:460][834]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.26-16.26.18:461][834]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.26-11.26.18
+[2026.11.26-16.26.18:461][834]LogWorld: Bringing up level for play took: 0.000975
+[2026.11.26-16.26.18:462][834]LogOnline: OSS: Creating online subsystem instance for: :Context_10
+[2026.11.26-16.26.18:464][834]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default 0.294
+[2026.11.26-16.26.18:464][834]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.26.18:902][877]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.18:902][877]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.19:750][974]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.19:750][974]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.20:374][ 49]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.20:374][ 49]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.21:089][134]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.21:089][134]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.21:726][209]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.21:726][209]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.22:201][266]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.22:201][266]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.22:710][327]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.22:710][327]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.23:849][462]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.23:849][462]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.24:516][542]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.24:516][542]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.25:256][630]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.25:256][630]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.25:973][716]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.25:974][716]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.26:608][792]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.26:608][792]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.27:052][845]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.27:052][845]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.27:613][912]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.27:613][912]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.28:123][973]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.28:123][973]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.28:681][ 40]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.28:681][ 40]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.29:223][105]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.29:223][105]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.29:623][153]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.29:623][153]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.29:907][186]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.29:907][186]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.30:307][234]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.30:307][234]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.30:615][271]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.30:615][271]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.30:916][307]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.30:916][307]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.31:209][341]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.31:209][341]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.31:680][397]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.31:680][397]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.31:947][429]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.31:947][429]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.32:181][457]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.32:181][457]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.32:448][489]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.32:448][489]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.32:698][519]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.32:698][519]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.32:918][545]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.32:918][545]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.33:185][577]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.33:185][577]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.33:460][610]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.33:460][610]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.33:760][646]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.33:760][646]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.34:027][678]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.34:027][678]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.34:569][743]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.34:569][743]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.35:193][816]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.35:193][816]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.35:802][885]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.35:802][885]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.36:693][990]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.36:693][990]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.37:269][ 58]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.37:269][ 58]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.37:978][143]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.37:978][143]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.38:522][208]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.38:522][208]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.39:191][288]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.39:192][288]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.39:575][334]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.39:575][334]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.40:134][401]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.40:134][401]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.40:484][439]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.40:484][439]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.40:684][463]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.40:684][463]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.40:902][489]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.40:902][489]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.41:111][514]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.41:111][514]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.41:128][516]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.41:128][516]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.41:346][541]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.41:346][541]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.41:972][613]LogBlueprintUserMessages: [StackingPlayer_5] Hello
+[2026.11.26-16.26.41:972][613]LogBlueprintUserMessages: [BlockSpawner_2] testing
+[2026.11.26-16.26.43:602][808]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.26.43:610][808]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.26-16.26.43:630][808]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.26-16.26.43:630][808]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.26.43:631][808]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.26.43:631][808]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.26-16.26.43:631][808]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.26.43:631][808]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.26.43:631][808]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.26.43:642][808]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.26.43:642][808]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.26-16.26.43:646][808]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.26.43:690][808]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.26-16.26.43:693][808]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.26.43:697][808]LogUObjectHash: Compacting FUObjectHashTables data took   2.75ms
+[2026.11.26-16.26.43:719][809]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2026.11.26-16.26.46:345][ 93]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:346][ 93]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:354][ 94]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:354][ 94]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:354][ 94]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:361][ 95]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:362][ 95]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:362][ 95]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:371][ 96]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:371][ 96]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:371][ 96]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:378][ 97]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:378][ 97]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:379][ 97]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:387][ 98]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:387][ 98]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:387][ 98]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:395][ 99]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:395][ 99]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:395][ 99]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:403][100]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:404][100]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:404][100]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:412][101]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:412][101]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:412][101]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:420][102]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:420][102]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:420][102]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:428][103]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:429][103]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:429][103]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:436][104]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:437][104]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:437][104]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:445][105]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:445][105]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:445][105]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:453][106]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:453][106]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:453][106]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:461][107]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:462][107]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:462][107]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:470][108]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:471][108]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:471][108]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:478][109]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:478][109]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:478][109]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:487][110]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:487][110]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:487][110]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:495][111]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:495][111]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:495][111]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:506][112]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:506][112]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:506][112]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:515][113]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:515][113]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:515][113]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:524][114]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:524][114]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:524][114]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:532][115]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:532][115]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:532][115]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:540][116]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:541][116]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:541][116]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:549][117]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:549][117]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:549][117]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:557][118]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:558][118]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:558][118]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:566][119]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:566][119]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:567][119]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:575][120]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:575][120]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:575][120]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:583][121]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:583][121]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:584][121]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:592][122]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:592][122]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:592][122]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:600][123]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:600][123]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:600][123]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:609][124]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:609][124]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:609][124]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:617][125]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:618][125]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:618][125]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:626][126]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:626][126]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:626][126]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:634][127]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:634][127]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:635][127]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:643][128]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:643][128]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:643][128]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:651][129]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:652][129]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:652][129]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:660][130]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:660][130]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:660][130]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:668][131]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:669][131]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:669][131]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:676][132]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:677][132]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:677][132]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:685][133]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:685][133]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:685][133]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:693][134]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:693][134]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:693][134]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:701][135]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:701][135]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:702][135]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:710][136]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:710][136]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:710][136]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:718][137]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:718][137]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:718][137]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:726][138]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:726][138]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:727][138]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:735][139]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:735][139]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:735][139]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:743][140]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:743][140]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:743][140]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:751][141]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:751][141]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:752][141]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:760][142]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:760][142]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:760][142]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:768][143]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:768][143]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:768][143]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:776][144]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:777][144]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:777][144]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:785][145]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:785][145]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:785][145]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:793][146]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:793][146]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:794][146]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:801][147]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:802][147]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:802][147]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:810][148]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:810][148]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:810][148]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:818][149]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:818][149]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:819][149]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:826][150]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:827][150]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:827][150]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:835][151]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:835][151]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:835][151]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:843][152]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:843][152]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:843][152]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:851][153]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:852][153]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:852][153]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:860][154]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:860][154]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:860][154]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:868][155]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:868][155]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:868][155]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:876][156]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:877][156]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:877][156]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:885][157]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:885][157]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:885][157]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:893][158]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:893][158]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:893][158]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:901][159]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:902][159]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:902][159]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:910][160]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:910][160]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:910][160]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:918][161]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:918][161]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:918][161]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:926][162]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:927][162]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:927][162]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:935][163]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:935][163]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:935][163]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:943][164]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:943][164]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:943][164]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:951][165]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:952][165]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:952][165]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:960][166]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:960][166]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:960][166]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:968][167]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:968][167]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:968][167]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:976][168]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:977][168]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:977][168]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:985][169]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:985][169]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:985][169]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:993][170]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:993][170]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.46:993][170]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:002][171]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:002][171]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:002][171]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:010][172]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:010][172]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:010][172]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:018][173]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:019][173]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:019][173]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:027][174]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:027][174]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:027][174]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:035][175]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:035][175]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:036][175]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:043][176]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:043][176]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:044][176]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:052][177]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:052][177]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:052][177]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:060][178]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:060][178]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:060][178]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:068][179]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:069][179]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:069][179]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:077][180]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.47:077][180]LogPhysics: Warning: Scale for /Engine/Transient.World_2:PersistentLevel.BP_Block_C_0.Cube has a component set to zero, which will result in a bad body instance. Scale:X=0.250 Y=0.250 Z=0.000
+[2026.11.26-16.26.58:116][759]LogEditorTransaction: Undo Set Scale
+[2026.11.26-16.26.58:147][759]LogOutputDevice: Warning: 
+
+Script Stack (0 frames):
+
+[2026.11.26-16.26.58:961][759]LogStats: FPlatformStackWalk::StackWalkAndDump -  0.814 s
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: === Handled ensure: ===
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: 
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: Ensure condition failed: !GIsTransacting [File:D:\Build\++UE4\Sync\Engine\Source\Editor\UnrealEd\Classes\Editor/TransBuffer.h] [Line: 72]
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: 
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: Stack: 
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbceebc918 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbce380cf0 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbce331e1a UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffb5ce88a16 UE4Editor-DetailCustomizations.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffb5ce899b5 UE4Editor-DetailCustomizations.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffb5ce43d01 UE4Editor-DetailCustomizations.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef3f889a UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef468d51 UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef4283d9 UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef3ae957 UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef490050 UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef28f418 UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef28fcfa UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef238d05 UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc4165644 UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc3f27b7a UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc3f01699 UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc4258613 UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc423c378 UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc41edc24 UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc424460d UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc4244dae UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc3ee2de3 UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:961][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc3f0fca6 UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc3f2d20d UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbce3322ad UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbce3573b6 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbce342d4c UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbce3dea93 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbce37ec6f UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbc3f025c8 UE4Editor-Kismet.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef239ada UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef2703de UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbceb5568e UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbceb43221 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef201041 UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef27224d UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffbef267b0f UE4Editor-Slate.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc176e4918 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc176d242f UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc176e7195 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc176cec40 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc454eef5c USER32.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc454ee684 USER32.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc176e8699 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ff76c7a6db0 UE4Editor.exe!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ff76c7bc3ec UE4Editor.exe!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ff76c7bc4ca UE4Editor.exe!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ff76c7cceae UE4Editor.exe!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ff76c7cfcbe UE4Editor.exe!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc466b7374 KERNEL32.DLL!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: [Callstack] 0x00007ffc469dcc91 ntdll.dll!UnknownFunction []
+[2026.11.26-16.26.58:962][759]LogOutputDevice: Error: 
+[2026.11.26-16.26.58:965][759]LogStats:                SubmitErrorReport -  0.000 s

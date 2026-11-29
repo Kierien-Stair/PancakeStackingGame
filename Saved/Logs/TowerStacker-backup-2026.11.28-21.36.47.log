@@ -1,0 +1,1499 @@
+﻿Log file open, 11/28/26 15:26:13
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: TowerStacker
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 14 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 0.089051
+LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -5:00, Platform Override: ''
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin CLionSourceCodeAccess
+LogPluginManager: Mounting plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting plugin GitSourceControl
+LogPluginManager: Mounting plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting plugin NullSourceCodeAccess
+LogPluginManager: Mounting plugin PerforceSourceControl
+LogPluginManager: Mounting plugin PlasticSourceControl
+LogPluginManager: Mounting plugin SubversionSourceControl
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin CryptoKeys
+LogPluginManager: Mounting plugin CurveEditorTools
+LogPluginManager: Mounting plugin DataValidation
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GameplayTagsEditor
+LogPluginManager: Mounting plugin MacGraphicsSwitching
+LogPluginManager: Mounting plugin MaterialAnalyzer
+LogPluginManager: Mounting plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting plugin PluginBrowser
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin ProxyLODPlugin
+LogPluginManager: Mounting plugin SkeletalReduction
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MagicLeapMedia
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin AndroidMedia
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin MediaPlayerEditor
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin NetcodeUnitTest
+LogPluginManager: Mounting plugin NUTUnrealEngine4
+LogPluginManager: Mounting plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting plugin OnlineSubsystemIOS
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting plugin AndroidMoviePlayer
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin AppleMoviePlayer
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GoogleCloudMessaging
+LogPluginManager: Mounting plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin PostSplashScreen
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin SteamVR
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogPluginManager: Mounting plugin ScreenshotTools
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogInit: Build: ++UE4+Release-4.24-CL-11590370
+LogInit: Engine Version: 4.24.3-11590370+++UE4+Release-4.24
+LogInit: Compatible Engine Version: 4.24.0-10570792+++UE4+Release-4.24
+LogInit: Net CL: 10570792
+LogInit: OS: Windows 10 (Release 2009) (), CPU: Intel(R) Core(TM) i5-4570 CPU @ 3.20GHz, GPU: NVIDIA GeForce GT 1030
+LogInit: Compiled (64-bit): Feb 24 2020 15:39:18
+LogInit: Compiled with Visual C++: 19.16.27032.01
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.24
+LogInit: Command Line: 
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_4.24/Engine/Binaries/Win64/
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 25
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 3
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 37
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 36
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 2
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 2
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 36
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 11
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 2
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 2
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 31
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 8
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 9
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 8
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[r.VSync:0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.28-20.26.14:305][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2026.11.28-20.26.14:305][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2026.11.28-20.26.14:306][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.28-20.26.14:306][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.28-20.26.14:310][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.11.28-20.26.14:310][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountPerSlice:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:32.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:32.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.11.28-20.26.14:311][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.11.28-20.26.14:312][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:312][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.SampleCount:16]]
+[2026.11.28-20.26.14:312][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.JitterIntegration:0]]
+[2026.11.28-20.26.14:312][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:16]]
+[2026.11.28-20.26.14:312][  0]LogInit: Selected Device Profile: [Windows]
+[2026.11.28-20.26.14:312][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2026.11.28-20.26.14:317][  0]LogHAL: Display: Platform has ~ 16 GB [17130061824 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.11.28-20.26.14:317][  0]LogInit: Going up to parent DeviceProfile []
+[2026.11.28-20.26.14:317][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.11.28-20.26.14:317][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountPerSlice:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:32.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:32.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Scalability.ini]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.SampleCount:16]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.JitterIntegration:0]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:16]]
+[2026.11.28-20.26.14:318][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.11.28-20.26.14:319][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2026.11.28-20.26.14:319][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2026.11.28-20.26.14:319][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Config/Windows/Engine.ini]
+[2026.11.28-20.26.14:319][  0]LogInit: Computer: DESKTOP-U20G1KO
+[2026.11.28-20.26.14:319][  0]LogInit: User: Tammy
+[2026.11.28-20.26.14:319][  0]LogInit: CPU Page size=4096, Cores=4
+[2026.11.28-20.26.14:319][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.11.28-20.26.14:319][  0]LogMemory: Memory total: Physical=16.0GB (16GB approx)
+[2026.11.28-20.26.14:319][  0]LogMemory: Platform Memory Stats for Windows
+[2026.11.28-20.26.14:319][  0]LogMemory: Process Physical Memory: 106.14 MB used, 106.14 MB peak
+[2026.11.28-20.26.14:319][  0]LogMemory: Process Virtual Memory: 99.76 MB used, 99.76 MB peak
+[2026.11.28-20.26.14:319][  0]LogMemory: Physical Memory: 9118.04 MB used,  7218.46 MB free, 16336.50 MB total
+[2026.11.28-20.26.14:319][  0]LogMemory: Virtual Memory: 5123.84 MB used,  134212608.00 MB free, 134217728.00 MB total
+[2026.11.28-20.26.14:323][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.11.28-20.26.14:367][  0]LogInit: Using OS detected language (en-US).
+[2026.11.28-20.26.14:368][  0]LogInit: Using OS detected locale (en-US).
+[2026.11.28-20.26.14:369][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so the 'en' localization will be used.
+[2026.11.28-20.26.14:588][  0]LogInit: Setting process to per monitor DPI aware
+[2026.11.28-20.26.14:620][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2026.11.28-20.26.14:620][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.11.28-20.26.14:837][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2026.11.28-20.26.14:837][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2026.11.28-20.26.14:837][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2026.11.28-20.26.14:837][  0]LogD3D11RHI: D3D11 adapters:
+[2026.11.28-20.26.15:003][  0]LogD3D11RHI:    0. 'NVIDIA GeForce GT 1030' (Feature Level 11_0)
+[2026.11.28-20.26.15:004][  0]LogD3D11RHI:       1967/0/8168 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:2, VendorId:0x10de
+[2026.11.28-20.26.15:006][  0]LogD3D11RHI:    1. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2026.11.28-20.26.15:006][  0]LogD3D11RHI:       0/0/8168 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2026.11.28-20.26.15:006][  0]LogD3D11RHI: Chosen D3D11 Adapter: 0
+[2026.11.28-20.26.15:017][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2026.11.28-20.26.15:017][  0]LogD3D11RHI:     GPU DeviceId: 0x1d01 (for the marketing name, search the web for "GPU Device Id")
+[2026.11.28-20.26.15:017][  0]LogWindows: EnumDisplayDevices:
+[2026.11.28-20.26.15:017][  0]LogWindows:    0. 'NVIDIA GeForce GT 1030' (P:0 D:1)
+[2026.11.28-20.26.15:017][  0]LogWindows:    1. 'NVIDIA GeForce GT 1030' (P:1 D:1)
+[2026.11.28-20.26.15:017][  0]LogWindows: DebugString: FoundDriverCount:2 
+[2026.11.28-20.26.15:017][  0]LogD3D11RHI:     Adapter Name: NVIDIA GeForce GT 1030
+[2026.11.28-20.26.15:018][  0]LogD3D11RHI:   Driver Version: 560.94 (internal:32.0.15.6094, unified:560.94)
+[2026.11.28-20.26.15:018][  0]LogD3D11RHI:      Driver Date: 8-14-2024
+[2026.11.28-20.26.15:018][  0]LogRHI: Texture pool is 1377 MB (70% of 1967 MB)
+[2026.11.28-20.26.15:146][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2026.11.28-20.26.15:147][  0]LogD3D11RHI: Async texture creation enabled
+[2026.11.28-20.26.15:164][  0]LogD3D11RHI: GPU Timing Frequency: 1000.000000 (Debug: 2 1)
+[2026.11.28-20.26.15:631][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AllDesktop'
+[2026.11.28-20.26.15:671][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ATC'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC1'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC1a'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_PVRTC'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ATCClient'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC1Client'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC1aClient'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_PVRTCClient'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2026.11.28-20.26.15:672][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2026.11.28-20.26.15:696][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2026.11.28-20.26.15:696][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2026.11.28-20.26.15:707][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxNoEditor'
+[2026.11.28-20.26.15:716][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2026.11.28-20.26.15:726][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2026.11.28-20.26.15:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64NoEditor'
+[2026.11.28-20.26.15:747][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Client'
+[2026.11.28-20.26.15:758][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Server'
+[2026.11.28-20.26.15:795][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Lumin'
+[2026.11.28-20.26.15:795][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LuminClient'
+[2026.11.28-20.26.15:816][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2026.11.28-20.26.15:816][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2026.11.28-20.26.15:826][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsNoEditor'
+[2026.11.28-20.26.15:837][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.11.28-20.26.15:847][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.11.28-20.26.15:857][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.11.28-20.26.15:857][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2026.11.28-20.26.15:861][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.11.28-20.26.15:902][  0]LogShaderCompilers: Guid format shader working directory is -32 characters bigger than the processId version (../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Intermediate/Shaders/WorkingDirectory/37164/).
+[2026.11.28-20.26.15:902][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/Tammy/AppData/Local/Temp/UnrealShaderWorkingDir/0AC4288544B20C86C01424970A717F31/'.
+[2026.11.28-20.26.15:903][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2026.11.28-20.26.15:903][  0]LogShaderCompilers: Cannot use XGE Shader Compiler as Incredibuild is not installed on this machine.
+[2026.11.28-20.26.15:903][  0]LogShaderCompilers: Display: Using Local Shader Compiler.
+[2026.11.28-20.26.16:731][  0]LogDerivedDataCache: Display: Max Cache Size: 512 MB
+[2026.11.28-20.26.16:804][  0]LogDerivedDataCache: Loaded boot cache 0.07s 78MB C:/Users/Tammy/AppData/Local/UnrealEngine/4.24/DerivedDataCache/Boot.ddc.
+[2026.11.28-20.26.16:804][  0]LogDerivedDataCache: Display: Loaded Boot cache: C:/Users/Tammy/AppData/Local/UnrealEngine/4.24/DerivedDataCache/Boot.ddc
+[2026.11.28-20.26.16:804][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.11.28-20.26.16:804][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2026.11.28-20.26.16:804][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.11.28-20.26.16:804][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2026.11.28-20.26.16:816][  0]LogDerivedDataCache: Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2026.11.28-20.26.16:816][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.11.28-20.26.16:816][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchical cache Hierarchy.
+[2026.11.28-20.26.16:818][  0]LogDerivedDataCache: Using Local data cache path C:/Users/Tammy/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2026.11.28-20.26.16:818][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2026.11.28-20.26.16:818][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchical cache Hierarchy.
+[2026.11.28-20.26.16:845][  0]LogMaterial: Verifying Global Shaders for PCD3D_SM5
+[2026.11.28-20.26.16:847][  0]LogSlate: Using FreeType 2.10.0
+[2026.11.28-20.26.16:848][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.11.28-20.26.16:915][  0]LogAssetRegistry: FAssetRegistry took 0.0033 seconds to start up
+[2026.11.28-20.26.17:265][  0]LogInit: Selected Device Profile: [Windows]
+[2026.11.28-20.26.17:445][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.11.28-20.26.17:445][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2026.11.28-20.26.17:445][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.11.28-20.26.17:445][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2026.11.28-20.26.17:445][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.11.28-20.26.17:461][  0]LogNetVersion: TowerStacker 1.0.0, NetCL: 10570792, EngineNetVer: 13, GameNetVer: 0 (Checksum: 4081141083)
+[2026.11.28-20.26.18:707][  0]LogPackageLocalizationCache: Processed 10 localized package path(s) for 1 prioritized culture(s) in 0.060165 seconds
+[2026.11.28-20.26.18:715][  0]LogUObjectArray: 46750 objects as part of root set at end of initial load.
+[2026.11.28-20.26.18:715][  0]LogUObjectAllocator: 8137160 out of 0 bytes used by permanent object pool.
+[2026.11.28-20.26.18:715][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.11.28-20.26.19:177][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2026.11.28-20.26.19:180][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.11.28-20.26.19:239][  0]SourceControl: Source control is disabled
+[2026.11.28-20.26.19:239][  0]SourceControl: Source control is disabled
+[2026.11.28-20.26.19:240][  0]SourceControl: Source control is disabled
+[2026.11.28-20.26.19:241][  0]SourceControl: Source control is disabled
+[2026.11.28-20.26.19:242][  0]SourceControl: Source control is disabled
+[2026.11.28-20.26.19:248][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.11.28-20.26.19:249][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.11.28-20.26.19:352][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.11.28-20.26.19:364][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.28-20.26.19:364][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.28-20.26.19:465][  0]LogOcInput: OculusInput pre-init called
+[2026.11.28-20.26.19:477][  0]LogWindows: Failed to load 'OVRPlugin.dll' (GetLastError=126)
+[2026.11.28-20.26.19:477][  0]LogWindows: File 'OVRPlugin.dll' does not exist
+[2026.11.28-20.26.19:552][  0]LogEngine: Initializing Engine...
+[2026.11.28-20.26.19:553][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2026.11.28-20.26.19:554][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.11.28-20.26.19:920][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.11.28-20.26.19:928][  0]LogAIModule: Creating AISystem for world Untitled
+[2026.11.28-20.26.19:949][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-20.26.19:949][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-20.26.19:949][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-20.26.19:949][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-20.26.19:949][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.28-20.26.19:949][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-20.26.19:949][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.28-20.26.19:949][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-20.26.19:950][  0]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.28-20.26.19:950][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.26.19:979][  0]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.26.20:019][  0]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.26.20:024][  0]LogInit: FAudioDevice initialized.
+[2026.11.28-20.26.20:024][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.11.28-20.26.20:125][  0]LogDerivedDataCache: Saved boot cache 0.10s 78MB C:/Users/Tammy/AppData/Local/UnrealEngine/4.24/DerivedDataCache/Boot.ddc.
+[2026.11.28-20.26.20:126][  0]LogInit: Texture streaming: Enabled
+[2026.11.28-20.26.20:137][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2026.11.28-20.26.20:137][  0]LogEditorSessionSummary: Verbose: Initializing EditorSessionSummaryWriter for editor session tracking
+[2026.11.28-20.26.20:139][  0]LogEditorSessionSummary: EditorSessionSummaryWriter initialized
+[2026.11.28-20.26.20:186][  0]LogInit: Transaction tracking system initialized
+[2026.11.28-20.26.20:198][  0]BlueprintLog: New page: Editor Load
+[2026.11.28-20.26.20:235][  0]LocalizationService: Localization service is disabled
+[2026.11.28-20.26.20:300][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.11.28-20.26.20:301][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.11.28-20.26.20:574][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/' took 0.01s
+[2026.11.28-20.26.20:574][  0]LogCook: Display: Max memory allowance for cook 16384mb min free memory 0mb
+[2026.11.28-20.26.20:574][  0]LogCook: Display: Mobile HDR setting 1
+[2026.11.28-20.26.21:371][  0]SourceControl: Source control is disabled
+[2026.11.28-20.26.21:371][  0]Cmd: MAP LOAD FILE="../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/StarterContent/Maps/Minimal_Default.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.11.28-20.26.21:381][  0]LightingResults: New page: Lighting Build
+[2026.11.28-20.26.21:382][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-20.26.21:382][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.26.21:382][  0]MapCheck: New page: Map Check
+[2026.11.28-20.26.21:382][  0]LightingResults: New page: Lighting Build
+[2026.11.28-20.26.21:406][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.88ms
+[2026.11.28-20.26.22:082][  0]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.28-20.26.22:103][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.11.28-20.26.22:133][  0]LogUObjectHash: Compacting FUObjectHashTables data took   2.65ms
+[2026.11.28-20.26.22:133][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.11.28-20.26.22:133][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.263ms to complete.
+[2026.11.28-20.26.22:133][  0]LogFileHelpers: Loading map 'Minimal_Default' took 0.762
+[2026.11.28-20.26.23:672][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.26.23:680][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.26.23:687][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.26.23:695][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.26.23:717][  0]LogCollectionManager: Loaded 0 collections in 0.002131 seconds
+[2026.11.28-20.26.23:753][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Collections/' took 0.00s
+[2026.11.28-20.26.23:753][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/Developers/Tammy/Collections/' took 0.00s
+[2026.11.28-20.26.23:753][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/Collections/' took 0.00s
+[2026.11.28-20.26.23:753][  0]LogContentBrowser: Native class hierarchy populated in 0.0094 seconds. Added 3015 classes and 717 folders.
+[2026.11.28-20.26.23:767][  0]LogContentBrowser: Native class hierarchy updated for 'WidgetCarousel' in 0.0004 seconds. Added 0 classes and 0 folders.
+[2026.11.28-20.26.24:394][  0]LogContentBrowser: Native class hierarchy updated for 'AddContentDialog' in 0.0003 seconds. Added 0 classes and 0 folders.
+[2026.11.28-20.26.24:409][  0]LogContentBrowser: Native class hierarchy updated for 'SceneOutliner' in 0.0004 seconds. Added 2 classes and 3 folders.
+[2026.11.28-20.26.24:514][  0]LogSlate: Took 0.000297 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.11.28-20.26.24:516][  0]LogSlate: Took 0.000264 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.11.28-20.26.24:531][  0]LogSlate: Took 0.009551 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.11.28-20.26.24:732][  0]LogRenderer: Reallocating scene render targets to support 656x324 Format 10 NumSamples 1 (Frame:1).
+[2026.11.28-20.26.24:861][  0]LogContentBrowser: Native class hierarchy updated for 'HierarchicalLODOutliner' in 0.0004 seconds. Added 0 classes and 0 folders.
+[2026.11.28-20.26.24:862][  0]LogLoad: (Engine Initialization) Total time: 12.88 seconds
+[2026.11.28-20.26.24:862][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2026.11.28-20.26.24:999][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.11.28-20.26.25:033][  0]LogSlate: Took 0.001274 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.11.28-20.26.25:215][  2]LogAssetRegistry: Asset discovery search completed in 8.3016 seconds
+[2026.11.28-20.26.25:219][  2]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000011 seconds (updated 0 objects)
+[2026.11.28-20.26.50:809][ 33]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.28-20.26.50:821][ 33]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.26.50:822][ 33]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.28-20.26.50:828][ 33]PIE: New page: PIE session: Minimal_Default (Nov 28, 2026, 10:26:50 AM)
+[2026.11.28-20.26.50:832][ 33]LogOnline: OSS: Creating online subsystem instance for: NULL
+[2026.11.28-20.26.50:835][ 33]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+[2026.11.28-20.26.50:837][ 33]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.26.50:844][ 33]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006706s)
+[2026.11.28-20.26.50:845][ 33]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.28-20.26.50:846][ 33]LogPlayLevel: PIE: World Init took: (0.002079s)
+[2026.11.28-20.26.50:846][ 33]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.009450s)
+[2026.11.28-20.26.50:871][ 33]LogUObjectHash: Compacting FUObjectHashTables data took   1.59ms
+[2026.11.28-20.26.50:876][ 33]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-20.26.50:876][ 33]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-20.26.50:876][ 33]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-20.26.50:876][ 33]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-20.26.50:876][ 33]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.28-20.26.50:876][ 33]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-20.26.50:876][ 33]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.28-20.26.50:876][ 33]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-20.26.50:876][ 33]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.28-20.26.50:876][ 33]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.26.50:899][ 33]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.26.50:912][ 33]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.26.50:914][ 33]LogInit: FAudioDevice initialized.
+[2026.11.28-20.26.50:929][ 33]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.28-20.26.50:939][ 33]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.28-15.26.50
+[2026.11.28-20.26.50:943][ 33]LogWorld: Bringing up level for play took: 0.004623
+[2026.11.28-20.26.50:944][ 33]LogOnline: OSS: Creating online subsystem instance for: :Context_5
+[2026.11.28-20.26.50:963][ 33]LogContentBrowser: Native class hierarchy updated for 'MovieSceneCapture' in 0.0004 seconds. Added 20 classes and 0 folders.
+[2026.11.28-20.26.50:990][ 33]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default 0.56
+[2026.11.28-20.26.50:990][ 33]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.26.56:760][705]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.26.58:114][867]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.04:820][670]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.06:437][864]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.15:570][957]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.16:160][ 28]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.22:206][753]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.22:405][777]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.25:998][208]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.26:373][253]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.31:033][812]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.31:366][852]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.35:763][379]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.27.35:780][379]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.28-20.27.35:800][379]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.28-20.27.35:800][379]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.27.35:803][379]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.35:803][379]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.27.35:803][379]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.27.35:803][379]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-20.27.35:803][379]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.27.35:813][379]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.28-20.27.35:813][379]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.27.35:818][379]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.27.35:843][379]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.27.35:847][379]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.27.35:851][379]LogUObjectHash: Compacting FUObjectHashTables data took   1.81ms
+[2026.11.28-20.27.35:867][380]LogPlayLevel: Display: Destroying online subsystem :Context_5
+[2026.11.28-20.27.39:121][758]LogRenderer: Reallocating scene render targets to support 656x332 Format 10 NumSamples 1 (Frame:10).
+[2026.11.28-20.27.39:176][759]LogRenderer: Reallocating scene render targets to support 656x344 Format 10 NumSamples 1 (Frame:12).
+[2026.11.28-20.27.39:226][760]LogRenderer: Reallocating scene render targets to support 656x348 Format 10 NumSamples 1 (Frame:14).
+[2026.11.28-20.27.40:438][897]LogRenderer: Reallocating scene render targets to support 656x352 Format 10 NumSamples 1 (Frame:18).
+[2026.11.28-20.27.40:488][898]LogRenderer: Reallocating scene render targets to support 656x356 Format 10 NumSamples 1 (Frame:20).
+[2026.11.28-20.27.40:641][906]LogRenderer: Reallocating scene render targets to support 656x360 Format 10 NumSamples 1 (Frame:26).
+[2026.11.28-20.29.06:744][352]LogEditorViewport: Clicking on Actor (LMB): BP_BlockSpawner_C (BlockSpawner)
+[2026.11.28-20.29.10:977][594]LogSlate: Took 0.000269 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.11.28-20.29.11:005][594]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/BluePrints/BP_BlockSpawner.BP_BlockSpawner
+[2026.11.28-20.29.11:245][594]LogContentBrowser: Native class hierarchy updated for 'BlueprintGraph' in 0.0006 seconds. Added 121 classes and 0 folders.
+[2026.11.28-20.29.12:339][594]LogSlate: Took 0.000268 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.11.28-20.29.12:532][595]LogSlate: Took 0.008900 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.11.28-20.29.24:868][850]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/BluePrints/Player/StackingPlayer.StackingPlayer
+[2026.11.28-20.29.52:820][100]LogSlate: Window 'Tutorials' being destroyed
+[2026.11.28-20.29.54:301][189]LogSlate: Window 'Tutorials' being destroyed
+[2026.11.28-20.29.57:998][459]LogSlate: Window 'StackingPlayer' being destroyed
+[2026.11.28-20.29.59:182][510]LogSlate: Window 'StackingPlayer' being destroyed
+[2026.11.28-20.29.59:187][510]LogRenderer: Reallocating scene render targets to support 984x540 Format 10 NumSamples 1 (Frame:42).
+[2026.11.28-20.30.04:617][133]LogEditorViewport: Clicking on Actor (LMB): StackingPlayer_C (StackingPlayer)
+[2026.11.28-20.30.06:540][133]LogEditorViewport: Clicking on Actor (LMB): StackingPlayer_C (StackingPlayer)
+[2026.11.28-20.30.07:087][133]LogEditorViewport: Clicking on Actor (LMB): BackGround_C (BackGround)
+[2026.11.28-20.30.07:267][133]LogEditorViewport: Clicking on Actor (context menu): BP_Sky_Sphere_C (BP_Sky_Sphere)
+[2026.11.28-20.30.11:233][484]LogEditorViewport: Clicking on Actor (double click): StackingPlayer_C (StackingPlayer)
+[2026.11.28-20.30.46:644][467]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.28-20.30.46:655][467]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.30.46:655][467]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.28-20.30.46:677][467]LogPlayLevel: [PlayLevel] Compiling StackingPlayer before play...
+[2026.11.28-20.30.47:094][467]LogUObjectHash: Compacting FUObjectHashTables data took   4.59ms
+[2026.11.28-20.30.47:095][467]LogPlayLevel: PlayLevel: Blueprint regeneration took 440 ms (1 blueprints)
+[2026.11.28-20.30.47:095][467]PIE: New page: PIE session: Minimal_Default (Nov 28, 2026, 10:30:47 AM)
+[2026.11.28-20.30.47:097][467]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.30.47:101][467]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004363s)
+[2026.11.28-20.30.47:102][467]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.28-20.30.47:102][467]LogPlayLevel: PIE: World Init took: (0.001131s)
+[2026.11.28-20.30.47:102][467]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.005671s)
+[2026.11.28-20.30.47:137][467]LogUObjectHash: Compacting FUObjectHashTables data took   2.76ms
+[2026.11.28-20.30.47:139][467]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-20.30.47:139][467]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-20.30.47:139][467]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-20.30.47:139][467]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-20.30.47:139][467]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.28-20.30.47:139][467]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-20.30.47:139][467]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.28-20.30.47:139][467]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-20.30.47:139][467]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.28-20.30.47:139][467]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.28-20.30.47:162][467]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.30.47:162][467]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.30.47:163][467]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.30.47:163][467]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.30.47:163][467]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.30.47:163][467]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.30.47:163][467]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.30.47:163][467]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.30.47:163][467]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.30.47:176][467]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.30.47:178][467]LogInit: FAudioDevice initialized.
+[2026.11.28-20.30.47:186][467]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.28-20.30.47:188][467]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.28-15.30.47
+[2026.11.28-20.30.47:188][467]LogWorld: Bringing up level for play took: 0.001005
+[2026.11.28-20.30.47:188][467]LogOnline: OSS: Creating online subsystem instance for: :Context_8
+[2026.11.28-20.30.47:191][467]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default 0.76
+[2026.11.28-20.30.47:191][467]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.30.59:801][964]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.31.00:643][ 64]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.31.14:512][721]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.31.15:037][784]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.32.07:346][893]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.32.08:027][972]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.32.29:131][496]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.32.29:141][496]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.28-20.32.29:161][496]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.28-20.32.29:162][496]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.32.29:162][496]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.32.29:162][496]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.32.29:162][496]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.32.29:162][496]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-20.32.29:162][496]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.32.29:171][496]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.28-20.32.29:172][496]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.32.29:176][496]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.32.29:211][496]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.32.29:215][496]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.32.29:220][496]LogUObjectHash: Compacting FUObjectHashTables data took   3.08ms
+[2026.11.28-20.32.29:236][497]LogPlayLevel: Display: Destroying online subsystem :Context_8
+[2026.11.28-20.32.33:023][812]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/BluePrints/BP_Block.BP_Block
+[2026.11.28-20.32.51:248][698]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.28-20.32.51:263][698]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.32.51:263][698]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.28-20.32.51:269][698]LogPlayLevel: [PlayLevel] Compiling BP_Block before play...
+[2026.11.28-20.32.51:568][698]LogUObjectHash: Compacting FUObjectHashTables data took   4.49ms
+[2026.11.28-20.32.51:568][698]LogPlayLevel: PlayLevel: Blueprint regeneration took 305 ms (1 blueprints)
+[2026.11.28-20.32.51:569][698]PIE: New page: PIE session: Minimal_Default (Nov 28, 2026, 10:32:51 AM)
+[2026.11.28-20.32.51:569][698]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.32.51:573][698]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004133s)
+[2026.11.28-20.32.51:574][698]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.28-20.32.51:574][698]LogPlayLevel: PIE: World Init took: (0.001051s)
+[2026.11.28-20.32.51:574][698]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.005338s)
+[2026.11.28-20.32.51:614][698]LogUObjectHash: Compacting FUObjectHashTables data took   2.83ms
+[2026.11.28-20.32.51:614][698]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-20.32.51:614][698]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-20.32.51:614][698]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-20.32.51:614][698]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-20.32.51:614][698]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.28-20.32.51:614][698]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-20.32.51:614][698]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.28-20.32.51:614][698]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-20.32.51:615][698]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.28-20.32.51:615][698]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.28-20.32.51:639][698]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.32.51:639][698]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.32.51:639][698]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.32.51:639][698]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.32.51:639][698]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.32.51:639][698]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.32.51:640][698]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.32.51:640][698]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.32.51:640][698]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.32.51:658][698]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.32.51:659][698]LogInit: FAudioDevice initialized.
+[2026.11.28-20.32.51:666][698]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.28-20.32.51:668][698]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.28-15.32.51
+[2026.11.28-20.32.51:668][698]LogWorld: Bringing up level for play took: 0.001189
+[2026.11.28-20.32.51:668][698]LogOnline: OSS: Creating online subsystem instance for: :Context_10
+[2026.11.28-20.32.51:671][698]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default 1.241
+[2026.11.28-20.32.51:671][698]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.32.55:141][104]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.32.56:233][235]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.33.24:774][650]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.33.25:853][778]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.33.27:283][945]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.33.27:284][945]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.28-20.33.27:304][945]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.28-20.33.27:304][945]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.33.27:304][945]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.33.27:304][945]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.33.27:304][945]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.33.27:304][945]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-20.33.27:304][945]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.33.27:318][945]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.28-20.33.27:318][945]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.33.27:322][945]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.33.27:359][945]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.33.27:363][945]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.33.27:367][945]LogUObjectHash: Compacting FUObjectHashTables data took   2.89ms
+[2026.11.28-20.33.27:388][946]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2026.11.28-20.33.47:509][185]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BluePrints/BP_BlockSpawner" FILE="../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/BP_BlockSpawner.uasset" SILENT=true
+[2026.11.28-20.33.47:585][185]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/BP_BlockSpawner4F99320F49A20527B3EC8ABCEBE7C709.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/BP_BlockSpawner.uasset'
+[2026.11.28-20.33.47:607][185]AssetCheck: New page: Asset Save: BP_BlockSpawner
+[2026.11.28-20.33.47:607][185]LogContentValidation: Display: Validating Blueprint /Game/BluePrints/BP_BlockSpawner.BP_BlockSpawner
+[2026.11.28-20.33.51:568][605]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.28-20.33.51:583][605]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.33.51:583][605]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.28-20.33.51:596][605]LogPlayLevel: [PlayLevel] Compiling StackingPlayer before play...
+[2026.11.28-20.33.51:824][605]LogPlayLevel: [PlayLevel] Compiling BP_BlockSpawner before play...
+[2026.11.28-20.33.52:087][605]LogUObjectHash: Compacting FUObjectHashTables data took   4.43ms
+[2026.11.28-20.33.52:088][605]LogPlayLevel: PlayLevel: Blueprint regeneration took 504 ms (2 blueprints)
+[2026.11.28-20.33.52:088][605]PIE: New page: PIE session: Minimal_Default (Nov 28, 2026, 10:33:52 AM)
+[2026.11.28-20.33.52:088][605]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.33.52:092][605]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004221s)
+[2026.11.28-20.33.52:094][605]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.28-20.33.52:094][605]LogPlayLevel: PIE: World Init took: (0.001836s)
+[2026.11.28-20.33.52:094][605]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.006264s)
+[2026.11.28-20.33.52:133][605]LogUObjectHash: Compacting FUObjectHashTables data took   2.84ms
+[2026.11.28-20.33.52:133][605]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-20.33.52:133][605]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-20.33.52:133][605]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-20.33.52:133][605]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-20.33.52:133][605]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.28-20.33.52:133][605]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-20.33.52:133][605]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.28-20.33.52:134][605]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-20.33.52:134][605]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.28-20.33.52:134][605]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.28-20.33.52:157][605]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.33.52:158][605]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.33.52:158][605]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.33.52:158][605]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.33.52:158][605]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.33.52:158][605]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.33.52:158][605]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.33.52:158][605]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.33.52:158][605]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.33.52:172][605]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.33.52:173][605]LogInit: FAudioDevice initialized.
+[2026.11.28-20.33.52:186][605]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.28-20.33.52:188][605]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.28-15.33.52
+[2026.11.28-20.33.52:188][605]LogWorld: Bringing up level for play took: 0.001230
+[2026.11.28-20.33.52:188][605]LogOnline: OSS: Creating online subsystem instance for: :Context_11
+[2026.11.28-20.33.52:191][605]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default -0.239
+[2026.11.28-20.33.52:191][605]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.34.14:555][268]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.34.15:765][412]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.34.57:571][382]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.34.58:213][458]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.35.35:137][864]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.35.35:792][941]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.35.39:447][378]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.35.39:458][378]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.28-20.35.39:478][378]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.28-20.35.39:478][378]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.35.39:478][378]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.35.39:478][378]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.35.39:478][378]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.35.39:478][378]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-20.35.39:479][378]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.35.39:492][378]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.28-20.35.39:492][378]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.35.39:496][378]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.35.39:536][378]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.35.39:540][378]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.35.39:545][378]LogUObjectHash: Compacting FUObjectHashTables data took   3.07ms
+[2026.11.28-20.35.39:569][379]LogPlayLevel: Display: Destroying online subsystem :Context_11
+[2026.11.28-20.38.35:834][833]BlueprintLog: New page: Compile StackingPlayer
+[2026.11.28-20.38.36:097][833]LogUObjectHash: Compacting FUObjectHashTables data took   4.52ms
+[2026.11.28-20.38.39:922][223]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/StackingPlayerE83DE7E548802A1918DC0E81CDFA24DB.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/Player/StackingPlayer.uasset'
+[2026.11.28-20.38.39:942][223]AssetCheck: New page: Asset Save: StackingPlayer
+[2026.11.28-20.38.39:942][223]LogContentValidation: Display: Validating Blueprint /Game/BluePrints/Player/StackingPlayer.StackingPlayer
+[2026.11.28-20.38.43:689][614]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.28-20.38.43:703][614]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.38.43:703][614]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.28-20.38.43:720][614]LogPlayLevel: [PlayLevel] Compiling BP_Block before play...
+[2026.11.28-20.38.43:939][614]LogPlayLevel: [PlayLevel] Compiling StackingPlayer before play...
+[2026.11.28-20.38.44:214][614]LogUObjectHash: Compacting FUObjectHashTables data took   4.38ms
+[2026.11.28-20.38.44:215][614]LogPlayLevel: PlayLevel: Blueprint regeneration took 511 ms (2 blueprints)
+[2026.11.28-20.38.44:215][614]PIE: New page: PIE session: Minimal_Default (Nov 28, 2026, 10:38:44 AM)
+[2026.11.28-20.38.44:215][614]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.38.44:220][614]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004139s)
+[2026.11.28-20.38.44:221][614]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.28-20.38.44:221][614]LogPlayLevel: PIE: World Init took: (0.001847s)
+[2026.11.28-20.38.44:222][614]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.006228s)
+[2026.11.28-20.38.44:261][614]LogUObjectHash: Compacting FUObjectHashTables data took   2.86ms
+[2026.11.28-20.38.44:262][614]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-20.38.44:262][614]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-20.38.44:262][614]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-20.38.44:262][614]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-20.38.44:262][614]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.28-20.38.44:262][614]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-20.38.44:262][614]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.28-20.38.44:262][614]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-20.38.44:262][614]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.28-20.38.44:262][614]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.38.44:297][614]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.38.44:316][614]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.38.44:318][614]LogInit: FAudioDevice initialized.
+[2026.11.28-20.38.44:327][614]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.28-20.38.44:329][614]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.28-15.38.44
+[2026.11.28-20.38.44:329][614]LogWorld: Bringing up level for play took: 0.001019
+[2026.11.28-20.38.44:329][614]LogOnline: OSS: Creating online subsystem instance for: :Context_12
+[2026.11.28-20.38.44:332][614]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default -0.098
+[2026.11.28-20.38.44:332][614]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.38.46:959][913]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.38.47:946][ 31]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.38.50:697][360]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.38.55:233][860]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.38.55:246][860]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.28-20.38.55:266][860]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.28-20.38.55:266][860]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.38.55:266][860]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.38.55:266][860]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.38.55:266][860]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.38.55:266][860]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-20.38.55:267][860]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.38.55:289][860]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.28-20.38.55:289][860]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.38.55:294][860]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.38.55:331][860]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.38.55:334][860]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.38.55:339][860]LogUObjectHash: Compacting FUObjectHashTables data took   2.80ms
+[2026.11.28-20.38.55:360][861]LogPlayLevel: Display: Destroying online subsystem :Context_12
+[2026.11.28-20.38.59:422][302]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/StackingPlayer7E1B5A5F48343D26F4CBA3BFFF786D8E.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/Player/StackingPlayer.uasset'
+[2026.11.28-20.38.59:439][302]AssetCheck: New page: Asset Save: StackingPlayer
+[2026.11.28-20.38.59:439][302]LogContentValidation: Display: Validating Blueprint /Game/BluePrints/Player/StackingPlayer.StackingPlayer
+[2026.11.28-20.39.03:486][748]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.28-20.39.03:501][748]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.39.03:501][748]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.28-20.39.03:507][748]LogPlayLevel: [PlayLevel] Compiling StackingPlayer before play...
+[2026.11.28-20.39.03:782][748]LogUObjectHash: Compacting FUObjectHashTables data took   4.75ms
+[2026.11.28-20.39.03:782][748]LogPlayLevel: PlayLevel: Blueprint regeneration took 281 ms (1 blueprints)
+[2026.11.28-20.39.03:782][748]PIE: New page: PIE session: Minimal_Default (Nov 28, 2026, 10:39:03 AM)
+[2026.11.28-20.39.03:783][748]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.39.03:787][748]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004109s)
+[2026.11.28-20.39.03:788][748]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.28-20.39.03:788][748]LogPlayLevel: PIE: World Init took: (0.001474s)
+[2026.11.28-20.39.03:788][748]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.005772s)
+[2026.11.28-20.39.03:828][748]LogUObjectHash: Compacting FUObjectHashTables data took   2.91ms
+[2026.11.28-20.39.03:829][748]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-20.39.03:829][748]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-20.39.03:829][748]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-20.39.03:829][748]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-20.39.03:829][748]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.28-20.39.03:829][748]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-20.39.03:829][748]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.28-20.39.03:829][748]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-20.39.03:829][748]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.28-20.39.03:829][748]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.28-20.39.03:853][748]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.39.03:854][748]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.39.03:854][748]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.39.03:854][748]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.39.03:854][748]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.39.03:854][748]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.39.03:854][748]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.39.03:854][748]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.39.03:854][748]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.39.03:868][748]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.39.03:870][748]LogInit: FAudioDevice initialized.
+[2026.11.28-20.39.03:882][748]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.28-20.39.03:884][748]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.28-15.39.03
+[2026.11.28-20.39.03:884][748]LogWorld: Bringing up level for play took: 0.001206
+[2026.11.28-20.39.03:884][748]LogOnline: OSS: Creating online subsystem instance for: :Context_13
+[2026.11.28-20.39.03:887][748]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default -0.544
+[2026.11.28-20.39.03:887][748]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.39.07:945][217]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.39.07:946][217]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.28-20.39.07:966][217]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.28-20.39.07:967][217]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.39.07:967][217]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.39.07:967][217]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.39.07:967][217]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.39.07:967][217]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-20.39.07:967][217]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.39.07:981][217]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.28-20.39.07:982][217]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.39.07:986][217]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.39.08:023][217]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.39.08:026][217]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.39.08:030][217]LogUObjectHash: Compacting FUObjectHashTables data took   2.83ms
+[2026.11.28-20.39.08:051][218]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2026.11.28-20.39.14:255][922]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/StackingPlayer698843C64427F9868AAA92AB1D8AAAF6.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/Player/StackingPlayer.uasset'
+[2026.11.28-20.39.14:272][922]AssetCheck: New page: Asset Save: StackingPlayer
+[2026.11.28-20.39.14:272][922]LogContentValidation: Display: Validating Blueprint /Game/BluePrints/Player/StackingPlayer.StackingPlayer
+[2026.11.28-20.39.18:994][443]LogTemp: Repeating last play command: Selected Viewport
+[2026.11.28-20.39.19:009][443]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.39.19:009][443]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.11.28-20.39.19:016][443]LogPlayLevel: [PlayLevel] Compiling StackingPlayer before play...
+[2026.11.28-20.39.19:293][443]LogUObjectHash: Compacting FUObjectHashTables data took   4.23ms
+[2026.11.28-20.39.19:294][443]LogPlayLevel: PlayLevel: Blueprint regeneration took 285 ms (1 blueprints)
+[2026.11.28-20.39.19:294][443]PIE: New page: PIE session: Minimal_Default (Nov 28, 2026, 10:39:19 AM)
+[2026.11.28-20.39.19:295][443]LogPlayLevel: Creating play world package: /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.39.19:299][443]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004023s)
+[2026.11.28-20.39.19:300][443]LogAIModule: Creating AISystem for world Minimal_Default
+[2026.11.28-20.39.19:300][443]LogPlayLevel: PIE: World Init took: (0.001136s)
+[2026.11.28-20.39.19:300][443]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/StarterContent/Maps/Minimal_Default.Minimal_Default to /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default (0.005346s)
+[2026.11.28-20.39.19:339][443]LogUObjectHash: Compacting FUObjectHashTables data took   2.89ms
+[2026.11.28-20.39.19:340][443]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-20.39.19:340][443]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-20.39.19:340][443]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-20.39.19:340][443]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-20.39.19:340][443]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.11.28-20.39.19:340][443]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-20.39.19:340][443]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.11.28-20.39.19:340][443]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-20.39.19:340][443]LogAudio: Display: Using built-in audio occlusion.
+[2026.11.28-20.39.19:340][443]LogAudioMixer: Display: Initializing audio mixer.
+[2026.11.28-20.39.19:362][443]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.39.19:362][443]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.39.19:362][443]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.39.19:362][443]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.39.19:362][443]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.39.19:363][443]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.39.19:363][443]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.39.19:363][443]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.39.19:363][443]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.39.19:376][443]LogAudioMixer: Display: Using Audio Device TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.39.19:377][443]LogInit: FAudioDevice initialized.
+[2026.11.28-20.39.19:387][443]LogLoad: Game class is 'StackerGameMode_C'
+[2026.11.28-20.39.19:389][443]LogWorld: Bringing World /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default.Minimal_Default up for play (max tick rate 0) at 2026.11.28-15.39.19
+[2026.11.28-20.39.19:389][443]LogWorld: Bringing up level for play took: 0.001132
+[2026.11.28-20.39.19:389][443]LogOnline: OSS: Creating online subsystem instance for: :Context_14
+[2026.11.28-20.39.19:392][443]PIE: Play in editor start time for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default 0.962
+[2026.11.28-20.39.19:392][443]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.39.25:885][213]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.39.26:820][325]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.39.42:826][239]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.39.44:263][406]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.39.46:926][723]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.39.46:928][723]LogAudioMixer: Display: Flush succeeded in the source manager command queue (1).
+[2026.11.28-20.39.46:948][723]LogAudioMixer: Display: Flush succeeded the source manager command queue (2).
+[2026.11.28-20.39.46:948][723]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.39.46:948][723]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.39.46:948][723]LogWorld: BeginTearingDown for /Game/StarterContent/Maps/UEDPIE_0_Minimal_Default
+[2026.11.28-20.39.46:948][723]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.39.46:948][723]LogWorld: UWorld::CleanupWorld for Minimal_Default, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-20.39.46:949][723]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.39.46:958][723]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.28-20.39.46:958][723]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel' has LevelScriptBlueprint '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default' with GeneratedClass '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default_C' with ClassGeneratedBy '/Game/StarterContent/Maps/Minimal_Default.Minimal_Default:PersistentLevel.Minimal_Default'
+[2026.11.28-20.39.46:964][723]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-20.39.47:002][723]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-20.39.47:005][723]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-20.39.47:010][723]LogUObjectHash: Compacting FUObjectHashTables data took   2.87ms
+[2026.11.28-20.39.47:032][724]LogPlayLevel: Display: Destroying online subsystem :Context_14
+[2026.11.28-20.42.00:659][440]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2026.11.28-20.42.00:880][440]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Minimal_Default_Auto145692AC64D93C27618BC11908C28C018.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Autosaves/Game/StarterContent/Maps/Minimal_Default_Auto1.umap'
+[2026.11.28-20.42.00:884][440]LogFileHelpers: Editor autosave (incl. sublevels) for '/Game/StarterContent/Maps/Minimal_Default' took 0.279
+[2026.11.28-20.42.00:884][440]LogFileHelpers: Editor autosave (incl. sublevels) for all levels took 0.279
+[2026.11.28-20.42.00:885][440]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/BluePrints/BP_Block] ([1] browsable assets)...
+[2026.11.28-20.42.00:993][440]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/BluePrints/BP_Block.BP_Block]
+[2026.11.28-20.42.00:993][440]OBJ SavePackage: Finished generating thumbnails for package [/Game/BluePrints/BP_Block]
+[2026.11.28-20.42.01:024][440]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/BP_Block_Auto19FE73354473DDBB5CA868AA92E5A42A9.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Autosaves/Game/BluePrints/BP_Block_Auto1.uasset'
+[2026.11.28-20.42.01:027][440]LogFileHelpers: Auto-saving content packages took 0.143
+[2026.11.28-20.47.18:916][392]LogAudioMixer: Warning: Changing default audio render device to new device: {0.0.0.00000000}.{382cf933-e3f1-444b-a607-b8349f097620}.
+[2026.11.28-20.47.18:916][392]LogTemp: Resetting audio stream to device id 
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: Name: Speakers (EPSON Projector UD Audio Device)
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.47.18:932][392]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.51.47:567][191]LogAudioMixer: Warning: Changing default audio render device to new device: {0.0.0.00000000}.{2639d7a8-3e88-480a-915d-a1bf08788cc3}.
+[2026.11.28-20.51.47:567][191]LogTemp: Resetting audio stream to device id 
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: Audio Device Output Speaker Info:
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: Name: TOSHIBA-TV (NVIDIA High Definition Audio)
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: Is Default: Yes
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: Sample Rate: 48000
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: Channel Count Used: 2
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: Device Channel Count: 2
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: Channel Order:
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: 0: FrontLeft
+[2026.11.28-20.51.47:598][191]LogAudioMixer: Display: 1: FrontRight
+[2026.11.28-20.53.12:052][439]LogAudioMixer: Display: Audio Buffer Underrun detected.
+[2026.11.28-21.36.40:079][772]LogUObjectHash: Compacting FUObjectHashTables data took   5.55ms
+[2026.11.28-21.36.41:931][772]LogSlate: Window 'Save Content' being destroyed
+[2026.11.28-21.36.41:965][772]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BluePrints/BP_Block" FILE="../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/BP_Block.uasset" SILENT=true
+[2026.11.28-21.36.41:991][772]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/BP_Block4A7DB6624C826CED046750B2D08D49F6.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/BluePrints/BP_Block.uasset'
+[2026.11.28-21.36.42:046][772]LogUObjectHash: Compacting FUObjectHashTables data took   0.99ms
+[2026.11.28-21.36.42:295][772]LogSavePackage: Moving '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Saved/Minimal_Default91DC3FAC4032BBE3D8A09785C75D5208.tmp' to '../../../../../../Users/Tammy/OneDrive/Documents/Unreal Projects/TowerStacker/Content/StarterContent/Maps/Minimal_Default.umap'
+[2026.11.28-21.36.42:342][772]LogFileHelpers: Saving map 'Minimal_Default' took 0.347
+[2026.11.28-21.36.42:406][772]LogSlate: Window 'TowerStacker - Unreal Editor' being destroyed
+[2026.11.28-21.36.42:647][772]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-21.36.42:647][772]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-21.36.42:798][772]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.28-21.36.42:799][772]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-21.36.42:799][772]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-21.36.42:922][772]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.28-21.36.42:922][772]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-21.36.42:922][772]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-21.36.43:187][772]AssetCheck: New page: Asset Save: multiple assets
+[2026.11.28-21.36.43:187][772]LogContentValidation: Display: Validating Blueprint /Game/BluePrints/BP_Block.BP_Block
+[2026.11.28-21.36.43:187][772]LogContentValidation: Display: Validating World /Game/StarterContent/Maps/Minimal_Default.Minimal_Default
+[2026.11.28-21.36.43:203][773]Cmd: QUIT_EDITOR
+[2026.11.28-21.36.43:203][773]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.11.28-21.36.43:220][773]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.11.28-21.36.43:221][773]LogAudioMixer: Display: No commands were queued while flushing the source manager.
+[2026.11.28-21.36.44:087][773]LogWindowsTextInputMethodSystem: Display: IME system now deactivated.
+[2026.11.28-21.36.44:144][773]LogExit: Preparing to exit.
+[2026.11.28-21.36.45:400][773]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-21.36.45:404][773]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-21.36.45:406][773]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-21.36.45:409][773]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-21.36.45:473][773]LogDemo: Cleaned up 0 splitscreen connections with owner deletion
+[2026.11.28-21.36.45:514][773]LogWorld: UWorld::CleanupWorld for None, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-21.36.45:514][773]LogExit: Editor shut down
+[2026.11.28-21.36.45:516][773]LogExit: Transaction tracking system shut down
+[2026.11.28-21.36.46:088][773]LogExit: Object subsystem successfully closed.
+[2026.11.28-21.36.46:119][773]LogShaderCompilers: Display: Shaders left to compile 0
+[2026.11.28-21.36.46:245][773]LogModuleManager: Shutting down and abandoning module BlueprintGraph (704)
+[2026.11.28-21.36.46:246][773]LogModuleManager: Shutting down and abandoning module MovieSceneCapture (702)
+[2026.11.28-21.36.46:246][773]LogModuleManager: Shutting down and abandoning module Voice (700)
+[2026.11.28-21.36.46:246][773]LogModuleManager: Shutting down and abandoning module HierarchicalLODOutliner (698)
+[2026.11.28-21.36.46:246][773]LogModuleManager: Shutting down and abandoning module SceneOutliner (696)
+[2026.11.28-21.36.46:246][773]LogModuleManager: Shutting down and abandoning module AddContentDialog (694)
+[2026.11.28-21.36.46:252][773]LogModuleManager: Shutting down and abandoning module WidgetCarousel (693)
+[2026.11.28-21.36.46:252][773]LogModuleManager: Shutting down and abandoning module EditorWidgets (690)
+[2026.11.28-21.36.46:252][773]LogModuleManager: Shutting down and abandoning module CollectionManager (688)
+[2026.11.28-21.36.46:254][773]LogModuleManager: Shutting down and abandoning module ExternalImagePicker (686)
+[2026.11.28-21.36.46:254][773]LogModuleManager: Shutting down and abandoning module StatsViewer (684)
+[2026.11.28-21.36.46:255][773]LogModuleManager: Shutting down and abandoning module VirtualTexturingEditor (682)
+[2026.11.28-21.36.46:255][773]LogModuleManager: Shutting down and abandoning module FoliageEdit (680)
+[2026.11.28-21.36.46:256][773]LogModuleManager: Shutting down and abandoning module LandscapeEditor (678)
+[2026.11.28-21.36.46:260][773]LogModuleManager: Shutting down and abandoning module MeshPaintMode (676)
+[2026.11.28-21.36.46:260][773]LogModuleManager: Shutting down and abandoning module SceneDepthPickerMode (674)
+[2026.11.28-21.36.46:260][773]LogModuleManager: Shutting down and abandoning module ActorPickerMode (672)
+[2026.11.28-21.36.46:260][773]LogModuleManager: Shutting down and abandoning module GeometryMode (670)
+[2026.11.28-21.36.46:260][773]LogModuleManager: Shutting down and abandoning module TextureAlignMode (668)
+[2026.11.28-21.36.46:260][773]LogModuleManager: Shutting down and abandoning module BspMode (666)
+[2026.11.28-21.36.46:260][773]LogModuleManager: Shutting down and abandoning module PIEPreviewDeviceProfileSelector (664)
+[2026.11.28-21.36.46:261][773]LogModuleManager: Shutting down and abandoning module SequenceRecorderSections (662)
+[2026.11.28-21.36.46:261][773]LogModuleManager: Shutting down and abandoning module AutomationWorker (660)
+[2026.11.28-21.36.46:261][773]LogModuleManager: Shutting down and abandoning module SteamVREditor (658)
+[2026.11.28-21.36.46:261][773]LogModuleManager: Shutting down and abandoning module OculusMR (656)
+[2026.11.28-21.36.46:261][773]LogModuleManager: Shutting down and abandoning module AudioCaptureEditor (654)
+[2026.11.28-21.36.46:262][773]LogModuleManager: Shutting down and abandoning module MatineeToLevelSequence (652)
+[2026.11.28-21.36.46:262][773]LogModuleManager: Shutting down and abandoning module LevelSequenceEditor (650)
+[2026.11.28-21.36.46:265][773]LogModuleManager: Shutting down and abandoning module PlacementMode (649)
+[2026.11.28-21.36.46:265][773]LogModuleManager: Shutting down and abandoning module MaterialEditor (648)
+[2026.11.28-21.36.46:267][773]LogModuleManager: Shutting down and abandoning module ActorSequenceEditor (644)
+[2026.11.28-21.36.46:269][773]LogModuleManager: Shutting down and abandoning module WmfMediaFactory (642)
+[2026.11.28-21.36.46:269][773]LogModuleManager: Shutting down and abandoning module WmfMediaEditor (640)
+[2026.11.28-21.36.46:269][773]LogModuleManager: Shutting down and abandoning module WebMMediaFactory (638)
+[2026.11.28-21.36.46:269][773]LogModuleManager: Shutting down and abandoning module WebMMediaEditor (636)
+[2026.11.28-21.36.46:269][773]LogModuleManager: Shutting down and abandoning module WebMMedia (634)
+[2026.11.28-21.36.46:270][773]LogModuleManager: Shutting down and abandoning module MediaPlayerEditor (632)
+[2026.11.28-21.36.46:272][773]LogModuleManager: Shutting down and abandoning module MediaCompositingEditor (630)
+[2026.11.28-21.36.46:273][773]LogModuleManager: Shutting down and abandoning module SequenceRecorder (629)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module OpenExrWrapper (626)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module ImgMediaFactory (624)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module ImgMediaEditor (622)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module AvfMediaFactory (620)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module AvfMediaEditor (618)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module AndroidMediaFactory (616)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module AndroidMediaEditor (614)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module MagicLeapMediaCodecFactory (612)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module MagicLeapMediaFactory (610)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module MagicLeapMediaEditor (608)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module CharacterAI (606)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module SmartSnapping (604)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module SessionServices (602)
+[2026.11.28-21.36.46:274][773]LogModuleManager: Shutting down and abandoning module MeshPaint (600)
+[2026.11.28-21.36.46:275][773]LogModuleManager: Shutting down and abandoning module ViewportSnapping (598)
+[2026.11.28-21.36.46:275][773]LogModuleManager: Shutting down and abandoning module ViewportInteraction (596)
+[2026.11.28-21.36.46:275][773]LogModuleManager: Shutting down and abandoning module ClothPainter (594)
+[2026.11.28-21.36.46:277][773]LogModuleManager: Shutting down and abandoning module SkeletalMeshEditor (593)
+[2026.11.28-21.36.46:278][773]LogModuleManager: Shutting down and abandoning module LogVisualizer (590)
+[2026.11.28-21.36.46:280][773]LogModuleManager: Shutting down and abandoning module IntroTutorials (588)
+[2026.11.28-21.36.46:281][773]LogModuleManager: Shutting down and abandoning module GameProjectGeneration (587)
+[2026.11.28-21.36.46:281][773]LogModuleManager: Shutting down and abandoning module LuminPlatformEditor (584)
+[2026.11.28-21.36.46:281][773]LogModuleManager: Shutting down and abandoning module IOSPlatformEditor (582)
+[2026.11.28-21.36.46:282][773]LogModuleManager: Shutting down and abandoning module AndroidPlatformEditor (580)
+[2026.11.28-21.36.46:282][773]LogModuleManager: Shutting down and abandoning module AndroidDeviceDetection (579)
+[2026.11.28-21.36.46:684][773]LogModuleManager: Shutting down and abandoning module WindowsPlatformEditor (576)
+[2026.11.28-21.36.46:685][773]LogModuleManager: Shutting down and abandoning module LuminRuntimeSettings (574)
+[2026.11.28-21.36.46:685][773]LogModuleManager: Shutting down and abandoning module IOSRuntimeSettings (572)
+[2026.11.28-21.36.46:685][773]LogModuleManager: Shutting down and abandoning module AndroidRuntimeSettings (570)
+[2026.11.28-21.36.46:685][773]LogModuleManager: Shutting down and abandoning module EditorInteractiveToolsFramework (568)
+[2026.11.28-21.36.46:685][773]LogModuleManager: Shutting down and abandoning module TimeManagementEditor (566)
+[2026.11.28-21.36.46:685][773]LogModuleManager: Shutting down and abandoning module InputBindingEditor (564)
+[2026.11.28-21.36.46:686][773]LogModuleManager: Shutting down and abandoning module MergeActors (562)
+[2026.11.28-21.36.46:687][773]LogModuleManager: Shutting down and abandoning module LocalizationDashboard (560)
+[2026.11.28-21.36.46:688][773]LogModuleManager: Shutting down and abandoning module LocalizationService (559)
+[2026.11.28-21.36.46:688][773]LogModuleManager: Shutting down and abandoning module HardwareTargeting (556)
+[2026.11.28-21.36.46:688][773]LogModuleManager: Shutting down and abandoning module DeviceProfileEditor (554)
+[2026.11.28-21.36.46:689][773]LogModuleManager: Shutting down and abandoning module UndoHistory (552)
+[2026.11.28-21.36.46:689][773]LogModuleManager: Shutting down and abandoning module XmlParser (550)
+[2026.11.28-21.36.46:689][773]LogModuleManager: Shutting down and abandoning module Blutility (548)
+[2026.11.28-21.36.46:690][773]LogModuleManager: Shutting down and abandoning module ProjectSettingsViewer (546)
+[2026.11.28-21.36.46:690][773]LogModuleManager: Shutting down and abandoning module ProjectTargetPlatformEditor (545)
+[2026.11.28-21.36.46:690][773]LogModuleManager: Shutting down and abandoning module EditorSettingsViewer (542)
+[2026.11.28-21.36.46:690][773]LogModuleManager: Shutting down and abandoning module SettingsEditor (540)
+[2026.11.28-21.36.46:691][773]LogModuleManager: Shutting down and abandoning module ProjectLauncher (538)
+[2026.11.28-21.36.46:691][773]LogModuleManager: Shutting down and abandoning module SessionFrontend (536)
+[2026.11.28-21.36.46:692][773]LogModuleManager: Shutting down and abandoning module ProfilerClient (534)
+[2026.11.28-21.36.46:692][773]LogModuleManager: Shutting down and abandoning module DeviceManager (532)
+[2026.11.28-21.36.46:693][773]LogModuleManager: Shutting down and abandoning module TargetDeviceServices (531)
+[2026.11.28-21.36.46:726][773]LogModuleManager: Shutting down and abandoning module AutomationController (528)
+[2026.11.28-21.36.46:726][773]LogModuleManager: Shutting down and abandoning module AutomationWindow (526)
+[2026.11.28-21.36.46:727][773]LogModuleManager: Shutting down and abandoning module Layers (524)
+[2026.11.28-21.36.46:729][773]LogModuleManager: Shutting down and abandoning module ComponentVisualizers (522)
+[2026.11.28-21.36.46:729][773]LogModuleManager: Shutting down and abandoning module DetailCustomizations (520)
+[2026.11.28-21.36.46:730][773]LogModuleManager: Shutting down and abandoning module PackagesDialog (518)
+[2026.11.28-21.36.46:730][773]LogModuleManager: Shutting down and abandoning module AnimationBlueprintEditor (516)
+[2026.11.28-21.36.46:732][773]LogModuleManager: Shutting down and abandoning module Persona (514)
+[2026.11.28-21.36.46:734][773]LogModuleManager: Shutting down and abandoning module AdvancedPreviewScene (513)
+[2026.11.28-21.36.46:734][773]LogModuleManager: Shutting down and abandoning module AnimGraph (511)
+[2026.11.28-21.36.46:734][773]LogModuleManager: Shutting down and abandoning module Kismet (508)
+[2026.11.28-21.36.46:742][773]LogModuleManager: Shutting down and abandoning module KismetWidgets (507)
+[2026.11.28-21.36.46:742][773]LogModuleManager: Shutting down and abandoning module GraphEditor (504)
+[2026.11.28-21.36.46:742][773]LogModuleManager: Shutting down and abandoning module StructViewer (502)
+[2026.11.28-21.36.46:742][773]LogModuleManager: Shutting down and abandoning module ClassViewer (500)
+[2026.11.28-21.36.46:742][773]LogModuleManager: Shutting down and abandoning module Toolbox (498)
+[2026.11.28-21.36.46:742][773]LogModuleManager: Shutting down and abandoning module ModuleUI (496)
+[2026.11.28-21.36.46:743][773]LogModuleManager: Shutting down and abandoning module OutputLog (494)
+[2026.11.28-21.36.46:744][773]LogModuleManager: Shutting down and abandoning module GammaUI (492)
+[2026.11.28-21.36.46:745][773]LogModuleManager: Shutting down and abandoning module Documentation (490)
+[2026.11.28-21.36.46:745][773]LogModuleManager: Shutting down and abandoning module ToolMenus (488)
+[2026.11.28-21.36.46:745][773]LogModuleManager: Shutting down and abandoning module LiveCoding (486)
+[2026.11.28-21.36.46:747][773]LogModuleManager: Shutting down and abandoning module LevelSequence (484)
+[2026.11.28-21.36.46:747][773]LogModuleManager: Shutting down and abandoning module MovieSceneTracks (482)
+[2026.11.28-21.36.46:747][773]LogModuleManager: Shutting down and abandoning module MovieScene (480)
+[2026.11.28-21.36.46:747][773]LogModuleManager: Shutting down and abandoning module StreamingPauseRendering (478)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module LauncherPlatform (476)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module AnalyticsET (474)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module PortalServices (472)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module PortalRpc (470)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module MessagingRpc (468)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module AudioMixerXAudio2 (466)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module AIModule (464)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module GameplayDebugger (463)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module AITestSuite (461)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module NavigationSystem (459)
+[2026.11.28-21.36.46:748][773]LogModuleManager: Shutting down and abandoning module ImageWriteQueue (456)
+[2026.11.28-21.36.46:752][773]LogModuleManager: Shutting down and abandoning module ProfilerService (454)
+[2026.11.28-21.36.46:765][773]LogModuleManager: Shutting down and abandoning module TaskGraph (452)
+[2026.11.28-21.36.46:766][773]LogModuleManager: Shutting down and abandoning module ScreenshotTools (450)
+[2026.11.28-21.36.46:766][773]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponentEditor (448)
+[2026.11.28-21.36.46:766][773]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponent (446)
+[2026.11.28-21.36.46:767][773]LogModuleManager: Shutting down and abandoning module OculusEditor (444)
+[2026.11.28-21.36.46:767][773]LogModuleManager: Shutting down and abandoning module OculusInput (442)
+[2026.11.28-21.36.46:767][773]LogModuleManager: Shutting down and abandoning module MobilePatchingUtils (440)
+[2026.11.28-21.36.46:767][773]LogModuleManager: Shutting down and abandoning module EditableMesh (438)
+[2026.11.28-21.36.46:767][773]LogModuleManager: Shutting down and abandoning module CustomMeshComponent (436)
+[2026.11.28-21.36.46:767][773]LogModuleManager: Shutting down and abandoning module CableComponent (434)
+[2026.11.28-21.36.46:767][773]LogModuleManager: Shutting down and abandoning module AudioCapture (432)
+[2026.11.28-21.36.46:767][773]LogModuleManager: Shutting down and abandoning module AudioCaptureRtAudio (431)
+[2026.11.28-21.36.46:768][773]LogModuleManager: Shutting down and abandoning module AssetTags (428)
+[2026.11.28-21.36.46:768][773]LogModuleManager: Shutting down and abandoning module ArchVisCharacter (426)
+[2026.11.28-21.36.46:768][773]LogModuleManager: Shutting down and abandoning module AppleImageUtilsBlueprintSupport (424)
+[2026.11.28-21.36.46:768][773]LogModuleManager: Shutting down and abandoning module AppleImageUtils (422)
+[2026.11.28-21.36.46:768][773]LogModuleManager: Shutting down and abandoning module AndroidPermission (420)
+[2026.11.28-21.36.46:768][773]LogModuleManager: Shutting down and abandoning module NUTUnrealEngine4 (418)
+[2026.11.28-21.36.46:769][773]LogModuleManager: Shutting down and abandoning module NetcodeUnitTest (416)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module MediaCompositing (414)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module ImgMedia (412)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module MagicLeapHelperVulkan (410)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module MagicLeapHelperOpenGL (408)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module MagicLeapAudio (406)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module GeometryCacheTracks (404)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module GeometryCacheSequencer (402)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module BackChannel (400)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module AutomationUtilsEditor (398)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module AutomationUtils (396)
+[2026.11.28-21.36.46:772][773]LogModuleManager: Shutting down and abandoning module AlembicImporter (394)
+[2026.11.28-21.36.46:773][773]LogModuleManager: Shutting down and abandoning module AlembicLibrary (393)
+[2026.11.28-21.36.46:773][773]LogModuleManager: Shutting down and abandoning module GeometryCache (392)
+[2026.11.28-21.36.46:773][773]LogModuleManager: Shutting down and abandoning module GeometryCacheEd (391)
+[2026.11.28-21.36.46:773][773]LogModuleManager: Shutting down and abandoning module VariantManagerContentEditor (386)
+[2026.11.28-21.36.46:773][773]LogModuleManager: Shutting down and abandoning module DatasmithContentEditor (384)
+[2026.11.28-21.36.46:776][773]LogModuleManager: Shutting down and abandoning module SpeedTreeImporter (382)
+[2026.11.28-21.36.46:776][773]LogModuleManager: Shutting down and abandoning module PluginBrowser (380)
+[2026.11.28-21.36.46:779][773]LogModuleManager: Shutting down and abandoning module MobileLauncherProfileWizard (378)
+[2026.11.28-21.36.46:780][773]LogModuleManager: Shutting down and abandoning module MaterialAnalyzer (376)
+[2026.11.28-21.36.46:781][773]LogModuleManager: Shutting down and abandoning module CurveEditorTools (374)
+[2026.11.28-21.36.46:781][773]LogModuleManager: Shutting down and abandoning module CryptoKeysOpenSSL (372)
+[2026.11.28-21.36.46:781][773]LogModuleManager: Shutting down and abandoning module CryptoKeys (370)
+[2026.11.28-21.36.46:781][773]LogModuleManager: Shutting down and abandoning module VisualStudioSourceCodeAccess (368)
+[2026.11.28-21.36.46:782][773]LogModuleManager: Shutting down and abandoning module VisualStudioCodeSourceCodeAccess (366)
+[2026.11.28-21.36.46:782][773]LogModuleManager: Shutting down and abandoning module UObjectPlugin (364)
+[2026.11.28-21.36.46:782][773]LogModuleManager: Shutting down and abandoning module SubversionSourceControl (362)
+[2026.11.28-21.36.46:783][773]LogModuleManager: Shutting down and abandoning module PlasticSourceControl (360)
+[2026.11.28-21.36.46:785][773]LogModuleManager: Shutting down and abandoning module PerforceSourceControl (358)
+[2026.11.28-21.36.46:787][773]LogModuleManager: Shutting down and abandoning module GitSourceControl (356)
+[2026.11.28-21.36.46:788][773]LogModuleManager: Shutting down and abandoning module SourceControl (355)
+[2026.11.28-21.36.46:789][773]LogModuleManager: Shutting down and abandoning module CLionSourceCodeAccess (352)
+[2026.11.28-21.36.46:789][773]LogModuleManager: Shutting down and abandoning module AnimationSharingEd (350)
+[2026.11.28-21.36.46:789][773]LogModuleManager: Shutting down and abandoning module ActorLayerUtilitiesEditor (348)
+[2026.11.28-21.36.46:789][773]LogModuleManager: Shutting down and abandoning module ActorLayerUtilities (346)
+[2026.11.28-21.36.46:789][773]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeEditor (344)
+[2026.11.28-21.36.46:789][773]LogModuleManager: Shutting down and abandoning module PaperTiledImporter (342)
+[2026.11.28-21.36.46:789][773]LogModuleManager: Shutting down and abandoning module PaperSpriteSheetImporter (340)
+[2026.11.28-21.36.46:789][773]LogModuleManager: Shutting down and abandoning module Paper2DEditor (338)
+[2026.11.28-21.36.46:792][773]LogModuleManager: Shutting down and abandoning module SignificanceManager (336)
+[2026.11.28-21.36.46:792][773]LogModuleManager: Shutting down and abandoning module RuntimePhysXCooking (334)
+[2026.11.28-21.36.46:792][773]LogModuleManager: Shutting down and abandoning module PhysXVehiclesEditor (332)
+[2026.11.28-21.36.46:792][773]LogModuleManager: Shutting down and abandoning module LocationServicesBPLibrary (328)
+[2026.11.28-21.36.46:792][773]LogModuleManager: Shutting down and abandoning module ActorSequence (326)
+[2026.11.28-21.36.46:792][773]LogModuleManager: Shutting down and abandoning module UdpMessaging (324)
+[2026.11.28-21.36.46:892][773]LogModuleManager: Shutting down and abandoning module TcpMessaging (322)
+[2026.11.28-21.36.46:994][773]LogModuleManager: Shutting down and abandoning module MagicLeapPrivileges (320)
+[2026.11.28-21.36.46:994][773]LogModuleManager: Shutting down and abandoning module MagicLeapPlanes (318)
+[2026.11.28-21.36.46:997][773]LogMagicLeapPlanes: Planes tracker already destroyed.
+[2026.11.28-21.36.46:997][773]LogModuleManager: Shutting down and abandoning module MagicLeapIdentity (316)
+[2026.11.28-21.36.46:997][773]LogModuleManager: Shutting down and abandoning module MagicLeapSecureStorage (314)
+[2026.11.28-21.36.46:997][773]LogModuleManager: Shutting down and abandoning module MagicLeapImageTracker (312)
+[2026.11.28-21.36.46:997][773]LogModuleManager: Shutting down and abandoning module MagicLeapHandTracking (310)
+[2026.11.28-21.36.46:997][773]LogModuleManager: Shutting down and abandoning module MagicLeapHandMeshing (308)
+[2026.11.28-21.36.46:997][773]LogModuleManager: Shutting down and abandoning module MagicLeapEyeTracker (306)
+[2026.11.28-21.36.46:997][773]LogModuleManager: Shutting down and abandoning module MagicLeapController (304)
+[2026.11.28-21.36.46:998][773]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.11.28-21.36.46:998][773]LogModuleManager: Shutting down and abandoning module MagicLeapARPin (302)
+[2026.11.28-21.36.46:998][773]LogModuleManager: Shutting down and abandoning module MagicLeapAR (300)
+[2026.11.28-21.36.46:998][773]LogModuleManager: Shutting down and abandoning module AugmentedReality (299)
+[2026.11.28-21.36.46:998][773]LogModuleManager: Shutting down and abandoning module GameplayTagsEditor (296)
+[2026.11.28-21.36.46:998][773]LogModuleManager: Shutting down and abandoning module FacialAnimationEditor (294)
+[2026.11.28-21.36.46:998][773]LogModuleManager: Shutting down and abandoning module FacialAnimation (292)
+[2026.11.28-21.36.46:998][773]LogModuleManager: Shutting down and abandoning module DataValidation (290)
+[2026.11.28-21.36.46:998][773]LogModuleManager: Shutting down and abandoning module AssetManagerEditor (288)
+[2026.11.28-21.36.47:000][773]LogModuleManager: Shutting down and abandoning module LevelEditor (287)
+[2026.11.28-21.36.47:003][773]LogModuleManager: Shutting down and abandoning module PixelInspectorModule (286)
+[2026.11.28-21.36.47:005][773]LogModuleManager: Shutting down and abandoning module CommonMenuExtensions (284)
+[2026.11.28-21.36.47:005][773]LogModuleManager: Shutting down and abandoning module MainFrame (282)
+[2026.11.28-21.36.47:005][773]LogModuleManager: Shutting down and abandoning module HotReload (281)
+[2026.11.28-21.36.47:007][773]LogModuleManager: Shutting down and abandoning module ContentBrowser (277)
+[2026.11.28-21.36.47:009][773]LogModuleManager: Shutting down and abandoning module TreeMap (275)
+[2026.11.28-21.36.47:010][773]LogModuleManager: Shutting down and abandoning module AnimationSharing (272)
+[2026.11.28-21.36.47:010][773]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeRuntime (270)
+[2026.11.28-21.36.47:010][773]LogModuleManager: Shutting down and abandoning module Paper2D (268)
+[2026.11.28-21.36.47:010][773]LogModuleManager: Shutting down and abandoning module WindowsMoviePlayer (266)
+[2026.11.28-21.36.47:013][773]LogModuleManager: Shutting down and abandoning module WebMMoviePlayer (264)
+[2026.11.28-21.36.47:014][773]LogModuleManager: Shutting down and abandoning module NetworkReplayStreaming (262)
+[2026.11.28-21.36.47:014][773]LogModuleManager: Shutting down and abandoning module PacketHandler (260)
+[2026.11.28-21.36.47:014][773]LogModuleManager: Shutting down and abandoning module ClothingSystemEditor (258)
+[2026.11.28-21.36.47:014][773]LogModuleManager: Shutting down and abandoning module ClothingSystemRuntimeNv (256)
+[2026.11.28-21.36.47:015][773]LogModuleManager: Shutting down and abandoning module MediaAssets (254)
+[2026.11.28-21.36.47:015][773]LogModuleManager: Shutting down and abandoning module Overlay (252)
+[2026.11.28-21.36.47:015][773]LogModuleManager: Shutting down and abandoning module OverlayEditor (251)
+[2026.11.28-21.36.47:015][773]LogModuleManager: Shutting down and abandoning module VREditor (248)
+[2026.11.28-21.36.47:016][773]LogModuleManager: Shutting down and abandoning module StringTableEditor (246)
+[2026.11.28-21.36.47:017][773]LogModuleManager: Shutting down and abandoning module GameplayTasksEditor (244)
+[2026.11.28-21.36.47:017][773]LogModuleManager: Shutting down and abandoning module BehaviorTreeEditor (242)
+[2026.11.28-21.36.47:019][773]LogModuleManager: Shutting down and abandoning module FunctionalTesting (240)
+[2026.11.28-21.36.47:020][773]LogModuleManager: Shutting down and abandoning module CollisionAnalyzer (238)
+[2026.11.28-21.36.47:021][773]LogModuleManager: Shutting down and abandoning module WorkspaceMenuStructure (237)
+[2026.11.28-21.36.47:022][773]LogModuleManager: Shutting down and abandoning module UMG (234)
+[2026.11.28-21.36.47:022][773]LogModuleManager: Shutting down and abandoning module UMGEditor (233)
+[2026.11.28-21.36.47:022][773]LogModuleManager: Shutting down and abandoning module MessageLog (231)
+[2026.11.28-21.36.47:022][773]LogModuleManager: Shutting down and abandoning module SlateReflector (226)
+[2026.11.28-21.36.47:024][773]LogModuleManager: Shutting down and abandoning module Slate (224)
+[2026.11.28-21.36.47:025][773]LogModuleManager: Shutting down and abandoning module SlateCore (222)
+[2026.11.28-21.36.47:025][773]LogModuleManager: Shutting down and abandoning module LandscapeEditorUtilities (220)
+[2026.11.28-21.36.47:025][773]LogModuleManager: Shutting down and abandoning module UnrealEd (218)
+[2026.11.28-21.36.47:025][773]LogModuleManager: Shutting down and abandoning module MRMesh (216)
+[2026.11.28-21.36.47:025][773]LogModuleManager: Shutting down and abandoning module SourceCodeAccess (214)
+[2026.11.28-21.36.47:025][773]LogModuleManager: Shutting down and abandoning module HeadMountedDisplay (212)
+[2026.11.28-21.36.47:025][773]LogModuleManager: Shutting down and abandoning module XAudio2 (210)
+[2026.11.28-21.36.47:026][773]LogModuleManager: Shutting down and abandoning module Networking (208)
+[2026.11.28-21.36.47:026][773]LogModuleManager: Shutting down and abandoning module Core (206)
+[2026.11.28-21.36.47:026][773]LogModuleManager: Shutting down and abandoning module MovieSceneTools (204)
+[2026.11.28-21.36.47:027][773]LogModuleManager: Shutting down and abandoning module CurveEditor (203)
+[2026.11.28-21.36.47:029][773]LogModuleManager: Shutting down and abandoning module Sequencer (201)
+[2026.11.28-21.36.47:032][773]LogModuleManager: Shutting down and abandoning module EditorStyle (200)
+[2026.11.28-21.36.47:035][773]LogModuleManager: Shutting down and abandoning module KismetCompiler (196)
+[2026.11.28-21.36.47:035][773]LogModuleManager: Shutting down and abandoning module MeshUtilities (194)
+[2026.11.28-21.36.47:035][773]LogModuleManager: Shutting down and abandoning module MeshMergeUtilities (193)
+[2026.11.28-21.36.47:036][773]LogModuleManager: Shutting down and abandoning module MeshReductionInterface (192)
+[2026.11.28-21.36.47:036][773]LogModuleManager: Shutting down and abandoning module MeshBoneReduction (191)
+[2026.11.28-21.36.47:036][773]LogModuleManager: Shutting down and abandoning module SkeletalMeshReduction (189)
+[2026.11.28-21.36.47:037][773]LogModuleManager: Shutting down and abandoning module ProxyLODMeshReduction (187)
+[2026.11.28-21.36.47:038][773]LogModuleManager: Shutting down and abandoning module QuadricMeshReduction (185)
+[2026.11.28-21.36.47:039][773]LogModuleManager: Shutting down and abandoning module MaterialBaking (181)
+[2026.11.28-21.36.47:040][773]LogModuleManager: Shutting down and abandoning module NullInstallBundleManager (176)
+[2026.11.28-21.36.47:040][773]LogModuleManager: Shutting down and abandoning module DerivedDataCache (174)
+[2026.11.28-21.36.47:040][773]LogDerivedDataCache: Shutdown
+[2026.11.28-21.36.47:040][773]LogModuleManager: Shutting down and abandoning module XGEController (172)
+[2026.11.28-21.36.47:041][773]LogModuleManager: Shutting down and abandoning module TargetPlatform (170)
+[2026.11.28-21.36.47:041][773]LogModuleManager: Shutting down and abandoning module VulkanShaderFormat (169)
+[2026.11.28-21.36.47:041][773]LogModuleManager: Shutting down and abandoning module ShaderFormatVectorVM (167)
+[2026.11.28-21.36.47:041][773]LogModuleManager: Shutting down and abandoning module ShaderFormatOpenGL (165)
+[2026.11.28-21.36.47:042][773]LogModuleManager: Shutting down and abandoning module ShaderFormatD3D (163)
+[2026.11.28-21.36.47:042][773]LogModuleManager: Shutting down and abandoning module MetalShaderFormat (161)
+[2026.11.28-21.36.47:043][773]LogModuleManager: Shutting down and abandoning module TextureFormatUncompressed (159)
+[2026.11.28-21.36.47:043][773]LogModuleManager: Shutting down and abandoning module TextureFormatPVR (157)
+[2026.11.28-21.36.47:043][773]LogModuleManager: Shutting down and abandoning module TextureFormatDXT (155)
+[2026.11.28-21.36.47:044][773]LogModuleManager: Shutting down and abandoning module TextureFormatIntelISPCTexComp (153)
+[2026.11.28-21.36.47:044][773]LogModuleManager: Shutting down and abandoning module TextureFormatASTC (151)
+[2026.11.28-21.36.47:044][773]LogModuleManager: Shutting down and abandoning module ImageWrapper (150)
+[2026.11.28-21.36.47:044][773]LogModuleManager: Shutting down and abandoning module TextureFormatAndroid (147)
+[2026.11.28-21.36.47:044][773]LogModuleManager: Shutting down and abandoning module AudioFormatOpus (145)
+[2026.11.28-21.36.47:045][773]LogModuleManager: Shutting down and abandoning module AudioFormatOgg (143)
+[2026.11.28-21.36.47:045][773]LogModuleManager: Shutting down and abandoning module AudioFormatADPCM (141)
+[2026.11.28-21.36.47:045][773]LogModuleManager: Shutting down and abandoning module WindowsServerTargetPlatform (139)
+[2026.11.28-21.36.47:045][773]LogModuleManager: Shutting down and abandoning module WindowsClientTargetPlatform (137)
+[2026.11.28-21.36.47:045][773]LogModuleManager: Shutting down and abandoning module WindowsTargetPlatform (135)
+[2026.11.28-21.36.47:045][773]LogModuleManager: Shutting down and abandoning module WindowsNoEditorTargetPlatform (133)
+[2026.11.28-21.36.47:045][773]LogModuleManager: Shutting down and abandoning module TVOSTargetPlatform (131)
+[2026.11.28-21.36.47:060][773]LogModuleManager: Shutting down and abandoning module LuminTargetPlatform (129)
+[2026.11.28-21.36.47:065][773]LogModuleManager: Shutting down and abandoning module LinuxAArch64ServerTargetPlatform (127)
+[2026.11.28-21.36.47:065][773]LogModuleManager: Shutting down and abandoning module LinuxAArch64ClientTargetPlatform (125)
+[2026.11.28-21.36.47:066][773]LogModuleManager: Shutting down and abandoning module LinuxAArch64NoEditorTargetPlatform (123)
+[2026.11.28-21.36.47:066][773]LogModuleManager: Shutting down and abandoning module LinuxServerTargetPlatform (121)
+[2026.11.28-21.36.47:067][773]LogModuleManager: Shutting down and abandoning module LinuxClientTargetPlatform (119)
+[2026.11.28-21.36.47:067][773]LogModuleManager: Shutting down and abandoning module LinuxNoEditorTargetPlatform (117)
+[2026.11.28-21.36.47:067][773]LogModuleManager: Shutting down and abandoning module Messaging (115)
+[2026.11.28-21.36.47:068][773]LogModuleManager: Shutting down and abandoning module IOSTargetPlatform (113)
+[2026.11.28-21.36.47:072][773]LogModuleManager: Shutting down and abandoning module AndroidTargetPlatform (111)
+[2026.11.28-21.36.47:104][773]LogModuleManager: Shutting down and abandoning module AllDesktopTargetPlatform (109)
+[2026.11.28-21.36.47:104][773]LogModuleManager: Shutting down and abandoning module InputCore (106)
+[2026.11.28-21.36.47:104][773]LogModuleManager: Shutting down and abandoning module Settings (104)
+[2026.11.28-21.36.47:104][773]LogModuleManager: Shutting down and abandoning module DirectoryWatcher (102)
+[2026.11.28-21.36.47:104][773]LogModuleManager: Shutting down and abandoning module PhysXCooking (100)
+[2026.11.28-21.36.47:105][773]LogModuleManager: Shutting down and abandoning module ChaosSolvers (98)
+[2026.11.28-21.36.47:106][773]LogModuleManager: Shutting down and abandoning module FieldSystemEngine (97)
+[2026.11.28-21.36.47:106][773]LogModuleManager: Shutting down and abandoning module Chaos (94)
+[2026.11.28-21.36.47:106][773]LogModuleManager: Shutting down and abandoning module WindowsPlatformFeatures (92)
+[2026.11.28-21.36.47:106][773]LogModuleManager: Shutting down and abandoning module GameplayMediaEncoder (91)
+[2026.11.28-21.36.47:106][773]LogModuleManager: Shutting down and abandoning module SteamVRInputDevice (88)
+[2026.11.28-21.36.47:106][773]LogModuleManager: Shutting down and abandoning module SteamVRInput (86)
+[2026.11.28-21.36.47:106][773]LogModuleManager: Shutting down and abandoning module SteamVR (84)
+[2026.11.28-21.36.47:107][773]LogHMD: Freeing OpenVRDLLHandle.
+[2026.11.28-21.36.47:107][773]LogModuleManager: Shutting down and abandoning module OculusHMD (82)
+[2026.11.28-21.36.47:108][773]LogModuleManager: Shutting down and abandoning module ExampleDeviceProfileSelector (80)
+[2026.11.28-21.36.47:108][773]LogModuleManager: Shutting down and abandoning module LauncherChunkInstaller (78)
+[2026.11.28-21.36.47:108][773]LogModuleManager: Shutting down and abandoning module OnlineBlueprintSupport (76)
+[2026.11.28-21.36.47:108][773]LogModuleManager: Shutting down and abandoning module OnlineSubsystem (72)
+[2026.11.28-21.36.47:110][773]LogModuleManager: Shutting down and abandoning module XMPP (67)
+[2026.11.28-21.36.47:111][773]LogModuleManager: Shutting down and abandoning module WebSockets (66)
+[2026.11.28-21.36.47:121][773]LogModuleManager: Shutting down and abandoning module HTTP (63)
+[2026.11.28-21.36.47:121][773]LogHttp: Display: Http module shutting down, but needs to wait on 1 outstanding Http requests:
+[2026.11.28-21.36.47:121][773]LogHttp: Display: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B80DF2C8E-45E5-3849-B121-6CB471838F35%7D&AppID=UEEditor.Rocket.Release&AppVersion=4.24.3-11590370%2B%2B%2BUE4%2BRelease-4.24&UserID=f63f38b244c0ee08b63c05bcb653d972%7Cf023fb8b176f4588a5b65a41c69f8f96%7C6717c19b-f502-499c-bee5-11af02cb7568&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[1] status=Processing
+[2026.11.28-21.36.47:123][773]LogModuleManager: Shutting down and abandoning module SSL (62)
+[2026.11.28-21.36.47:125][773]LogModuleManager: Shutting down and abandoning module WmfMedia (58)
+[2026.11.28-21.36.47:127][773]LogModuleManager: Shutting down and abandoning module Media (57)
+[2026.11.28-21.36.47:128][773]LogModuleManager: Shutting down and abandoning module MagicLeap (54)
+[2026.11.28-21.36.47:128][773]LogModuleManager: Shutting down and abandoning module VariantManagerContent (52)
+[2026.11.28-21.36.47:129][773]LogModuleManager: Shutting down and abandoning module DatasmithContent (50)
+[2026.11.28-21.36.47:129][773]LogModuleManager: Shutting down and abandoning module AISupportModule (48)
+[2026.11.28-21.36.47:129][773]LogModuleManager: Shutting down and abandoning module DesktopPlatform (46)
+[2026.11.28-21.36.47:129][773]LogModuleManager: Shutting down and abandoning module PlatformCryptoOpenSSL (44)
+[2026.11.28-21.36.47:130][773]LogModuleManager: Shutting down and abandoning module PlatformCryptoTypes (42)
+[2026.11.28-21.36.47:130][773]LogModuleManager: Shutting down and abandoning module PlatformCrypto (40)
+[2026.11.28-21.36.47:130][773]LogModuleManager: Shutting down and abandoning module AnimationModifiers (38)
+[2026.11.28-21.36.47:131][773]LogModuleManager: Shutting down and abandoning module PropertyEditor (37)
+[2026.11.28-21.36.47:132][773]LogModuleManager: Shutting down and abandoning module AudioEditor (34)
+[2026.11.28-21.36.47:134][773]LogModuleManager: Shutting down and abandoning module TextureCompressor (32)
+[2026.11.28-21.36.47:137][773]LogModuleManager: Shutting down and abandoning module RenderCore (30)
+[2026.11.28-21.36.47:137][773]LogModuleManager: Shutting down and abandoning module Landscape (28)
+[2026.11.28-21.36.47:137][773]LogModuleManager: Shutting down and abandoning module SlateRHIRenderer (26)
+[2026.11.28-21.36.47:144][773]LogModuleManager: Shutting down and abandoning module OpenGLDrv (24)
+[2026.11.28-21.36.47:145][773]LogModuleManager: Shutting down and abandoning module D3D11RHI (22)
+[2026.11.28-21.36.47:145][773]LogModuleManager: Shutting down and abandoning module AnimGraphRuntime (20)
+[2026.11.28-21.36.47:146][773]LogModuleManager: Shutting down and abandoning module Renderer (18)
+[2026.11.28-21.36.47:147][773]LogModuleManager: Shutting down and abandoning module Engine (16)
+[2026.11.28-21.36.47:147][773]LogModuleManager: Shutting down and abandoning module CoreUObject (14)
+[2026.11.28-21.36.47:147][773]LogModuleManager: Shutting down and abandoning module NetworkFile (12)
+[2026.11.28-21.36.47:147][773]LogModuleManager: Shutting down and abandoning module CookedIterativeFile (10)
+[2026.11.28-21.36.47:147][773]LogModuleManager: Shutting down and abandoning module StreamingFile (8)
+[2026.11.28-21.36.47:148][773]LogModuleManager: Shutting down and abandoning module SandboxFile (6)
+[2026.11.28-21.36.47:148][773]LogModuleManager: Shutting down and abandoning module PakFile (4)
+[2026.11.28-21.36.47:148][773]LogModuleManager: Shutting down and abandoning module RSA (3)
+[2026.11.28-21.36.47:152][773]LogD3D11RHI: Shutdown
+[2026.11.28-21.36.47:152][773]LogD3D11RHI: CleanupD3DDevice
+[2026.11.28-21.36.47:164][773]LogExit: Exiting.
+[2026.11.28-21.36.47:177][773]Log file closed, 11/28/26 16:36:47
